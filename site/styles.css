@@ -227,6 +227,31 @@ mark { background: color-mix(in srgb, var(--accent) 40%, transparent); color: in
 .empty { text-align: center; padding: 80px 20px; color: var(--ink-2); border: 1px dashed var(--line-hi); border-radius: var(--r-lg); }
 .empty-t { font-family: var(--serif); font-size: 34px; color: var(--ink); margin: 0 0 6px; }
 
+/* ---------- apply ---------- */
+.c-foot { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 6px; }
+.c-foot .c-tags { margin: 0; padding: 0; flex: 1; }
+.apply-btn { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; text-decoration: none; background: var(--ink); color: var(--bg); transition: .2s var(--ease); }
+.apply-btn:hover { background: var(--accent); color: var(--accent-ink); }
+.apply-btn svg { width: 13px; height: 13px; stroke-width: 2.4; }
+.badge.new { background: color-mix(in srgb, var(--coral) 85%, transparent); color: #fff; }
+.mode-pill { font-size: 11px; color: var(--ink-3); }
+.portals { padding: 20px 0 60px; }
+.p-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 22px; }
+.p-head h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 5vw, 56px); letter-spacing: -.02em; line-height: 1; margin: 0; }
+.p-head p { max-width: 46ch; margin: 0; color: var(--ink-2); }
+.p-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.portal { display: flex; flex-direction: column; gap: 6px; padding: 18px; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--card); text-decoration: none; transition: .25s var(--ease); position: relative; }
+.portal:hover { transform: translateY(-2px); border-color: var(--accent); }
+.portal b { font-size: 15.5px; letter-spacing: -.01em; padding-right: 22px; }
+.portal span { font-size: 13.5px; color: var(--ink-2); }
+.portal small { font-size: 12px; color: var(--ink-3); margin-top: auto; padding-top: 6px; }
+.portal svg { position: absolute; top: 18px; right: 16px; width: 15px; height: 15px; color: var(--ink-3); }
+.portal.first { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.portal.first span, .portal.first small, .portal.first svg { color: var(--accent-ink); opacity: .75; }
+.p-sub { font-size: 18px; letter-spacing: -.02em; margin: 40px 0 4px; }
+.p-note { color: var(--ink-3); font-size: 14px; margin: 0 0 16px; }
+.states .portal { padding: 14px 16px; }
+
 /* ---------- about / footer ---------- */
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 20px 0 80px; }
 .about > div { padding: 28px; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--card); }
@@ -268,7 +293,7 @@ mark { background: color-mix(in srgb, var(--accent) 40%, transparent); color: in
 .panel table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 10px 0; }
 .panel td, .panel th { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 .mode { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; background: var(--card-hi); border: 1px solid var(--line); color: var(--ink); margin-top: 8px; }
-.d-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
+.d-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; text-decoration: none; font-weight: 500; font-size: 14px; border: 1px solid var(--line-hi); transition: .2s var(--ease); }
 .btn:hover { transform: translateY(-1px); border-color: var(--ink); }
 .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: transparent; }

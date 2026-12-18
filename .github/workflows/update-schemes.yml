@@ -1,0 +1,65 @@
+name: Update schemes and deploy site
+
+# Re-scrapes government scheme portals every day so newly released schemes
+# show up on the site (marked "New"), then redeploys the site to GitHub Pages.
+on:
+  schedule:
+    - cron: "30 0 * * *"   # every day at 06:00 IST
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: ["site/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-schemes
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Scrape schemes
+        run: python scraper/scrape.py --workers 3 | tee scrape.log
+      - name: Commit updated data
+        run: |
+          if git diff --quiet -- data site/data.js; then
+            echo "No scheme changes today."
+            exit 0
+          fi
+          git config user.name  "schemescout-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          NEW=$(grep -m1 -o 'New since last run: [0-9]*' scrape.log | grep -o '[0-9]*$' || echo 0)
+          git add data site/data.js
+          git commit -m "Update schemes data ($(date -u +%Y-%m-%d), $NEW new)"
+          git push
+
+  deploy:
+    needs: scrape
+    # deploy even if today's scrape failed, so the site keeps serving the last good data
+    if: always()
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

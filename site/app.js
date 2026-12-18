@@ -7,7 +7,7 @@
   const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   /* ---------- state ---------- */
-  const state = { q: "", level: "", st: "", topics: new Set(), startupOnly: false, openOnly: false, sort: "relevance", shown: PAGE, savedView: false };
+  const state = { q: "", level: "", st: "", topics: new Set(), startupOnly: false, openOnly: false, newOnly: false, onlineOnly: false, sort: "relevance", shown: PAGE, savedView: false };
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
   let savedInit = []; try { savedInit = JSON.parse(store.get("ss-saved") || "[]"); } catch {}
   const saved = new Set(savedInit);
@@ -18,11 +18,15 @@
   $("#themeBtn").onclick = () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; store.set("ss-theme", root.dataset.theme); };
 
   /* ---------- index ---------- */
-  const today = new Date().toISOString().slice(0, 10);
+  const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const today = ymd(new Date());
+  const recentCut = ymd(new Date(Date.now() - 45 * 864e5));
   ALL.forEach(s => {
     s._hay = [s.name, s.short, s.summary, s.ministry, s.department, (s.tags || []).join(" "), (s.states || []).join(" "), (s.topics || []).join(" ")].join(" ").toLowerCase();
     s._closed = !!(s.closeDate && s.closeDate.slice(0, 10) < today);
     s._org = s.ministry || s.department || (s.states || []).join(", ");
+    s._new = !!(s.firstSeen && DATA.baselineDate && s.firstSeen > DATA.baselineDate && s.firstSeen >= recentCut);
+    s._online = (s.applyModes || []).some(m => /online/i.test(m));
   });
 
   const states = new Map();
@@ -43,7 +47,7 @@
   if (DATA.generatedAt) {
     const d = new Date(DATA.generatedAt);
     $("#stDate").textContent = d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-    $("#footMeta").textContent = `${ALL.length} schemes · data from myScheme & Startup India · updated ${$("#stDate").textContent}`;
+    $("#footMeta").textContent = `${ALL.length} schemes · data from myScheme & Startup India · refreshed daily · last update ${$("#stDate").textContent}`;
   }
   // sparkline: schemes per topic, purely decorative
   (() => {
@@ -79,11 +83,13 @@
   stateSel.onchange = () => { state.st = stateSel.value; reset(); };
   $("#startupOnly").onchange = e => { state.startupOnly = e.target.checked; reset(); };
   $("#openOnly").onchange = e => { state.openOnly = e.target.checked; reset(); };
+  $("#newOnly").onchange = e => { state.newOnly = e.target.checked; reset(); };
+  $("#onlineOnly").onchange = e => { state.onlineOnly = e.target.checked; reset(); };
   $("#sortSel").onchange = e => { state.sort = e.target.value; reset(); };
   let tmr; $("#q").oninput = e => { clearTimeout(tmr); tmr = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); reset(); }, 120); };
   $("#resetBtn").onclick = () => {
-    Object.assign(state, { q: "", level: "", st: "", startupOnly: false, openOnly: false, savedView: false });
-    state.topics.clear(); $("#q").value = ""; stateSel.value = ""; $("#startupOnly").checked = $("#openOnly").checked = false;
+    Object.assign(state, { q: "", level: "", st: "", startupOnly: false, openOnly: false, newOnly: false, onlineOnly: false, savedView: false });
+    state.topics.clear(); $("#q").value = ""; stateSel.value = ""; $("#startupOnly").checked = $("#openOnly").checked = $("#newOnly").checked = $("#onlineOnly").checked = false;
     [...$("#levelSeg").children].forEach((x, i) => x.classList.toggle("on", i === 0));
     topicChips.querySelectorAll(".on").forEach(c => c.classList.remove("on"));
     $("#savedBtn").classList.remove("on"); reset();
@@ -110,6 +116,8 @@
       (!state.st || (s.states || []).includes(state.st) || (s.states || []).includes("All")) &&
       (!state.startupOnly || s.startupFocus) &&
       (!state.openOnly || !s._closed) &&
+      (!state.newOnly || s._new) &&
+      (!state.onlineOnly || s._online) &&
       [...state.topics].every(t => (s.topics || []).includes(t)) &&
       terms.every(t => s._hay.includes(t)));
     const by = {
@@ -117,6 +125,7 @@
       az: (a, b) => a.name.localeCompare(b.name),
       central: (a, b) => (a.level !== "Central") - (b.level !== "Central") || a.name.localeCompare(b.name),
       closing: (a, b) => (a.closeDate || "9999").localeCompare(b.closeDate || "9999"),
+      newest: (a, b) => (b.firstSeen || "").localeCompare(a.firstSeen || "") || a.name.localeCompare(b.name),
     };
     return r.sort(by[state.sort]);
   }
@@ -127,6 +136,9 @@
     return h;
   };
 
+  const arrowSvg = `<svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>`;
+  const applyHref = s => s.applyUrl || s.sourceUrl;
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
   const bookmarkSvg = `<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`;
   function card(s, terms, i) {
     const lvl = s.level === "Central" ? "central" : "state";
@@ -134,6 +146,7 @@
     return `<article class="card" data-id="${esc(s.id)}" tabindex="0" style="animation-delay:${Math.min(i, 12) * 25}ms">
       <div class="c-top">
         <span class="badge ${lvl}">${esc(where)}</span>
+        ${s._new ? '<span class="badge new">New</span>' : ""}
         ${s.startupFocus ? '<span class="badge hot">Startup</span>' : ""}
         ${s._closed ? '<span class="badge closed">Closed</span>' : ""}
         <button class="c-save ${saved.has(s.id) ? "on" : ""}" data-save="${esc(s.id)}" aria-label="Save">${bookmarkSvg}</button>
@@ -141,7 +154,10 @@
       <h3 class="c-title">${hl(s.name, terms)}</h3>
       <p class="c-org">${esc(s._org)}</p>
       <p class="c-sum">${hl(s.summary, terms)}</p>
-      <div class="c-tags">${(s.topics || []).slice(0, 3).map(t => `<span>${esc(t)}</span>`).join("")}</div>
+      <div class="c-foot">
+        <div class="c-tags">${(s.topics || []).slice(0, 2).map(t => `<span>${esc(t)}</span>`).join("")}</div>
+        <a class="apply-btn" href="${esc(applyHref(s))}" target="_blank" rel="noopener" data-apply>${s.applyUrl ? "Apply" : "Details"} ${arrowSvg}</a>
+      </div>
     </article>`;
   }
 
@@ -173,6 +189,7 @@
   $("#grid").addEventListener("click", e => {
     const sv = e.target.closest("[data-save]");
     if (sv) { e.stopPropagation(); toggleSave(sv.dataset.save); return; }
+    if (e.target.closest("[data-apply]")) return;
     const c = e.target.closest(".card"); if (c) openDrawer(c.dataset.id);
   });
   $("#grid").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.classList.contains("card")) openDrawer(e.target.dataset.id); });
@@ -233,10 +250,13 @@
     ];
     if (s.closeDate) facts.push(["Closes", new Date(s.closeDate).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })]);
     if ((s.targetBeneficiaries || []).length) facts.push(["For", s.targetBeneficiaries.join(", ")]);
+    if ((s.applyModes || []).length) facts.push(["Apply", s.applyModes.join(" / ")]);
+    if (s._new) facts.push(["Added", new Date(s.firstSeen).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })]);
 
     $("#dBody").innerHTML = `
       <div class="d-meta">
         <span class="badge ${s.level === "Central" ? "central" : "state"}">${esc(s.level)}</span>
+        ${s._new ? '<span class="badge new">New</span>' : ""}
         ${s.startupFocus ? '<span class="badge hot">Startup</span>' : ""}
         ${s._closed ? '<span class="badge closed">Closed</span>' : ""}
         ${(s.topics || []).map(t => `<span class="badge closed">${esc(t)}</span>`).join("")}
@@ -245,12 +265,13 @@
       <p class="d-org">${esc([s.ministry, s.department].filter(Boolean).join(" · ") || s._org)}</p>
       <p class="d-sum">${esc(s.summary)}</p>
       <div class="d-facts">${facts.map(f => `<div class="fact"><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join("")}</div>
+      <div class="d-cta">
+        ${s.applyUrl ? `<a class="btn primary" href="${esc(s.applyUrl)}" target="_blank" rel="noopener">Apply on ${esc(host(s.applyUrl))} ${arrowSvg}</a>` : ""}
+        ${officialRefs.filter(r => r.url !== s.applyUrl).map(r => `<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title || "Official link")} ${arrowSvg}</a>`).join("")}
+        <a class="btn ${s.applyUrl ? "" : "primary"}" href="${esc(s.sourceUrl)}" target="_blank" rel="noopener">View on ${esc(s.source)} ${arrowSvg}</a>
+      </div>
       <div class="tabs" role="tablist">${tabs.map((t, i) => `<button role="tab" data-i="${i}" class="${i ? "" : "on"}">${t[0]}</button>`).join("")}</div>
       ${tabs.map((t, i) => `<div class="panel" data-p="${i}" ${i ? "hidden" : ""}>${t[2] ? t[1] : md(t[1])}</div>`).join("")}
-      <div class="d-cta">
-        ${officialRefs.map((r, i) => `<a class="btn ${i ? "" : "primary"}" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title || "Official link")} <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>`).join("")}
-        <a class="btn ${officialRefs.length ? "" : "primary"}" href="${esc(s.sourceUrl)}" target="_blank" rel="noopener">View on ${esc(s.source)} <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-      </div>
       <p class="d-src">Source: ${esc(s.source)}. Confirm the latest rules on the official site before applying.</p>`;
     $("#dBody").querySelector(".tabs").onclick = e => {
       const b = e.target.closest("button"); if (!b) return;
@@ -277,6 +298,31 @@
   };
 
   let tt; function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("show"), 1800); }
+
+  /* ---------- where to apply ---------- */
+  const PORTALS = [
+    ["Startup India", "https://www.startupindia.gov.in", "Get DPIIT startup recognition, the 80-IAC tax holiday and the National Startup Awards.", "Start here"],
+    ["Udyam Registration", "https://udyamregistration.gov.in", "Free MSME registration. Most MSME subsidies and loans ask for your Udyam number.", "Start here"],
+    ["Startup India Seed Fund", "https://seedfund.startupindia.gov.in", "Apply for seed grants and loans of up to ₹50 lakh through approved incubators.", "Funding"],
+    ["JanSamarth", "https://www.jansamarth.in", "One portal for government-linked loans, including the Credit Guarantee Scheme for Startups.", "Loans"],
+    ["PMEGP e-Portal", "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp", "Apply for PMEGP margin-money subsidy on loans for new micro enterprises.", "Subsidy"],
+    ["MeitY Startup Hub", "https://msh.meity.gov.in", "Tech startup programmes such as SAMRIDH, GENESIS and TIDE 2.0.", "Tech"],
+    ["BIRAC", "https://birac.nic.in", "Biotech grants including the Biotechnology Ignition Grant (BIG).", "Biotech"],
+    ["Atal Innovation Mission", "https://aim.gov.in", "Find an Atal Incubation Centre and AIM innovation challenges.", "Incubation"],
+    ["NIDHI (DST)", "https://nidhi.dst.gov.in", "PRAYAS prototype grants, EIR fellowships and seed support via DST incubators.", "Grants"],
+    ["IP India", "https://ipindia.gov.in", "File patents and trademarks. Recognised startups get fee rebates.", "IP"],
+    ["GeM", "https://gem.gov.in", "Sell to government buyers. Startups get relaxed turnover and experience norms.", "Market access"],
+    ["National Single Window", "https://www.nsws.gov.in", "Approvals and registrations from central ministries and states in one place.", "Approvals"],
+    ["myScheme", "https://www.myscheme.gov.in", "The government's full scheme directory, where this site's data comes from.", "Directory"],
+  ];
+  $("#portalGrid").innerHTML = PORTALS.map(([n, u, d, t], i) => `<a class="portal ${i < 2 ? "first" : ""}" href="${u}" target="_blank" rel="noopener">${arrowSvg}<b>${esc(n)}</b><span>${esc(d)}</span><small>${esc(t)} · ${esc(host(u))}</small></a>`).join("");
+  (() => {
+    const by = new Map();
+    ALL.forEach(s => { if (s.level !== "State" || !s.applyUrl) return; const h = host(s.applyUrl); (s.states || []).forEach(st => { if (st === "All") return; const m = by.get(st) || new Map(); m.set(h, (m.get(h) || { n: 0, url: s.applyUrl })); m.get(h).n++; by.set(st, m); }); });
+    const rows = [...by.entries()].map(([st, m]) => { const [h, v] = [...m.entries()].sort((a, b) => b[1].n - a[1].n)[0]; return { st, h, n: v.n, url: "https://" + h }; })
+      .filter(r => r.n >= 2).sort((a, b) => a.st.localeCompare(b.st));
+    $("#statePortalGrid").innerHTML = rows.map(r => `<a class="portal" href="${esc(r.url)}" target="_blank" rel="noopener">${arrowSvg}<b>${esc(r.st)}</b><small>${esc(r.h)} · used by ${r.n} schemes</small></a>`).join("");
+  })();
 
   /* ---------- boot ---------- */
   persistSaved();

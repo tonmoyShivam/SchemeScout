@@ -7,6 +7,7 @@ startup-schemes/
 ├── scraper/
 │   ├── scrape.py           # the scraper (Python 3.9+, needs `requests`)
 │   └── seed_schemes.json   # hand-checked core programmes (DPIIT 80-IAC, AIM, NIDHI, TIDE 2.0)
+├── .github/workflows/update-schemes.yml   # daily auto-update + deploy
 ├── data/schemes.json       # scraped dataset (456 schemes, full details)
 └── site/                   # the website (plain HTML/CSS/JS, no build step)
     ├── index.html
@@ -25,7 +26,19 @@ cd site && python -m http.server 8000   # then open http://localhost:8000
 
 To put it online, upload the `site/` folder to any static host (GitHub Pages, Netlify, Vercel, Cloudflare Pages).
 
-## Refresh the data
+## Automatic daily updates
+
+`.github/workflows/update-schemes.yml` runs every day at 06:00 IST. It re-runs the scraper, commits any changed data, and redeploys the site to GitHub Pages. Schemes that appear for the first time are stamped with a `firstSeen` date and shown with a **New** badge (and under the "Recently added" filter) for 45 days.
+
+One-time setup: in the repo go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. Then open the **Actions** tab, pick "Update schemes and deploy site" and click **Run workflow** once. The site will be live at `https://<your-username>.github.io/SchemeScout/`.
+
+Safety nets: if the portal blocks the scraper and it gets less than 60% of the previous schemes, the run stops without touching the data, and the site keeps serving the last good copy. If one scheme's details fail to load, the previous details are kept.
+
+## Apply links
+
+Every scheme has an `applyUrl`, the scraper's best guess at the official page where you apply, picked from the links in the scheme's application steps and references (guideline PDFs and FAQs are skipped). The site shows it as an **Apply** button on each card and in the detail panel. The "Where to apply" section lists the main national portals plus each state's most-used application portal.
+
+## Refresh the data by hand
 
 ```bash
 pip install requests
@@ -34,7 +47,7 @@ python scrape.py              # full scrape, about 4 minutes
 python scrape.py --limit 30   # quick test
 ```
 
-This rewrites `data/schemes.json` and `site/data.js`. Run it weekly (for example with Windows Task Scheduler or a GitHub Action) to keep schemes current.
+This rewrites `data/schemes.json` and `site/data.js`. The GitHub Action below does this daily for you.
 
 ### What it scrapes
 

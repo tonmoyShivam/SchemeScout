@@ -24,6 +24,7 @@
     </a>
     <nav class="nav-links">
       <a href="#explore">Explore</a>
+      <a href="#apply">Where to apply</a>
       <button class="link-btn" id="savedBtn">Saved <span class="pill-count" id="savedCount">0</span></button>
       <a href="#about">About</a>
     </nav>
@@ -92,6 +93,16 @@
             Startup-focused only
           </label>
           <label class="toggle">
+            <input type="checkbox" id="newOnly" />
+            <span class="track"><span class="thumb"></span></span>
+            Recently added
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="onlineOnly" />
+            <span class="track"><span class="thumb"></span></span>
+            Apply online
+          </label>
+          <label class="toggle">
             <input type="checkbox" id="openOnly" />
             <span class="track"><span class="thumb"></span></span>
             Hide closed schemes
@@ -111,6 +122,7 @@
               <option value="az">A → Z</option>
               <option value="central">Central first</option>
               <option value="closing">Closing soon</option>
+              <option value="newest">Newest first</option>
             </select></div>
           </div>
         </div>
@@ -123,10 +135,21 @@
       </div>
     </section>
 
+    <section id="apply" class="portals">
+      <div class="p-head">
+        <h2>Where to apply</h2>
+        <p>Most startup schemes are applied for on one of these official portals. Register on the first two before anything else.</p>
+      </div>
+      <div class="p-grid" id="portalGrid"></div>
+      <h3 class="p-sub">State application portals</h3>
+      <p class="p-note">The portal each state uses most for the schemes on this site, worked out from the scraped apply links.</p>
+      <div class="p-grid states" id="statePortalGrid"></div>
+    </section>
+
     <section id="about" class="about">
       <div>
         <h2>How this works</h2>
-        <p>A Python scraper pulls scheme data from <a href="https://www.myscheme.gov.in" target="_blank" rel="noopener">myScheme</a>, the Government of India's national scheme directory, which aggregates central ministries and state departments. Core Startup India, AIM, DST and MeitY programmes are added from their official portals. Each scheme is tagged by what it offers so you can filter by need.</p>
+        <p>A Python scraper runs every day on GitHub and pulls scheme data from <a href="https://www.myscheme.gov.in" target="_blank" rel="noopener">myScheme</a>, the Government of India's national scheme directory, which aggregates central ministries and state departments. Core Startup India, AIM, DST and MeitY programmes are added from their official portals. Each scheme is tagged by what it offers, newly released schemes are marked <b>New</b>, and every scheme links to the page where you apply.</p>
       </div>
       <div>
         <h2>Before you apply</h2>

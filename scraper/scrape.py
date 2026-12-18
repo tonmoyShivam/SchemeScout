@@ -37,6 +37,7 @@ Be polite: the default is 4 parallel requests with retries and back-off.
 from __future__ import annotations
 
 import argparse
+import html
 import concurrent.futures as cf
 import datetime as dt
 import json
@@ -194,13 +195,86 @@ def normalise(f: dict, det: dict | None) -> dict:
     rec["topics"] = classify(rec)
     blob = " ".join([rec["name"], rec["summary"], " ".join(rec["tags"])])
     rec["startupFocus"] = bool(STARTUP_WORDS.search(blob))
+    return finalise(rec)
+
+
+# ---------------------------------------------------------------- apply links
+MD_LINK = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)|(https?://[^\s)<>\]\"']+)")
+GOOD = re.compile(r"appl|regist|portal|login|sign ?up|online|official|website|form|click here|visit", re.I)
+BAD_URL = re.compile(r"\.(pdf|docx?|xlsx?|jpg|png)(\?|$)|youtube\.com|youtu\.be", re.I)
+BAD_TITLE = re.compile(r"guideline|brochure|faq|notification|manual|circular|order|gazette|contact|grievance", re.I)
+
+
+def pick_apply_url(rec: dict) -> str | None:
+    """Best guess at the page where a founder actually applies."""
+    cands = []
+    for a in rec.get("apply") or []:
+        for n, m in enumerate(MD_LINK.finditer(a.get("steps") or "")):
+            title, url = (m.group(1) or ""), (m.group(2) or m.group(3)).rstrip(".,;")
+            score = 10 - min(n, 5) + (6 if GOOD.search(title) else 0) + (4 if a.get("mode") == "Online" else 0)
+            cands.append((score, url, title))
+    for r in rec.get("refs") or []:
+        t = r.get("title") or ""
+        score = (8 if re.search(r"appl|regist|portal|online", t, re.I) else 3 if re.search(r"website|official", t, re.I) else 0)
+        cands.append((score, r["url"], t))
+    cands = [c for c in cands if not BAD_URL.search(c[1]) and not BAD_TITLE.search(c[2])]
+    if not cands:
+        return None
+    return max(cands, key=lambda c: c[0])[1].split("#:~:")[0]
+
+
+def finalise(rec: dict) -> dict:
+    """Clean double-escaped HTML entities and add apply info."""
+    def clean(v):
+        if isinstance(v, str):
+            v = html.unescape(html.unescape(v))
+            return re.sub(r"(\s*<br\s*/?>\s*)+$", "", v.strip()).strip()
+        if isinstance(v, list):
+            return [clean(x) for x in v]
+        if isinstance(v, dict):
+            return {k: clean(x) for k, x in v.items()}
+        return v
+    rec = clean(rec)
+    modes = [a.get("mode") for a in rec.get("apply") or [] if a.get("mode")]
+    rec["applyModes"] = sorted(set(modes))
+    rec["applyUrl"] = pick_apply_url(rec)
     return rec
 
 
-def write_outputs(records: list[dict]):
+def load_previous() -> dict:
+    try:
+        return json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def write_outputs(records: list[dict], prev: dict | None = None, min_ratio: float = 0.6):
+    prev = prev if prev is not None else load_previous()
+    today = dt.date.today().isoformat()
+    old = {r["id"]: r for r in prev.get("schemes", [])}
+
+    # Safety net: if the portal blocked us and we got far fewer schemes, keep the old data.
+    if old and len(records) < min_ratio * len(old):
+        sys.exit(f"Only {len(records)} schemes scraped vs {len(old)} before; not overwriting data.")
+
+    baseline = prev.get("baselineDate") or today
+    for r in records:
+        o = old.get(r["id"])
+        r["firstSeen"] = (o or {}).get("firstSeen") or today
+        # if a detail fetch failed this run, keep yesterday's details
+        if o and not r.get("benefits") and o.get("benefits"):
+            for k in ("details", "benefits", "exclusions", "eligibility", "apply", "documents", "refs",
+                      "applyUrl", "applyModes", "benefitTypes", "schemeType", "targetBeneficiaries"):
+                r.setdefault(k, o.get(k))
+                if not r.get(k):
+                    r[k] = o.get(k)
+    added = [r["name"] for r in records if r["id"] not in old] if old else []
+    removed = [o["name"] for k, o in old.items() if k not in {r["id"] for r in records}]
+
     records.sort(key=lambda r: (not r["startupFocus"], r["level"] != "Central", r["name"].lower()))
     payload = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "baselineDate": baseline,
         "count": len(records),
         "sources": ["https://www.myscheme.gov.in", "https://www.startupindia.gov.in"],
         "schemes": records,
@@ -211,6 +285,9 @@ def write_outputs(records: list[dict]):
         "window.SCHEME_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n", encoding="utf-8"
     )
     print(f"Wrote {len(records)} schemes -> {DATA_JSON} and {SITE_JS}")
+    print(f"New since last run: {len(added)}" + "".join(f"\n  + {n}" for n in added[:50]))
+    if removed:
+        print(f"No longer listed: {len(removed)}" + "".join(f"\n  - {n}" for n in removed[:50]))
 
 
 def main():
@@ -250,7 +327,7 @@ def main():
         for s in seeds:
             if s["name"].lower() not in known:
                 s.setdefault("topics", classify({**s, "benefits": s.get("benefits", "")}))
-                records.append(s)
+                records.append(finalise(s))
 
     write_outputs(records)
 
