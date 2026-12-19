@@ -22,6 +22,10 @@
       <span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M9 21l5-10 4 7 2-3 3 6" /></svg></span>
       SchemeScout
     </a>
+    <div class="view-tabs" role="tablist" aria-label="Sections">
+      <a href="#top" role="tab" id="tabSchemes" class="on" aria-selected="true">Schemes</a>
+      <a href="#news" role="tab" id="tabNews" aria-selected="false">News <span class="live-dot"></span></a>
+    </div>
     <nav class="nav-links">
       <a href="#explore">Explore</a>
       <a href="#apply">Where to apply</a>
@@ -34,7 +38,7 @@
     </button>
   </header>
 
-  <main>
+  <main id="viewSchemes">
     <section class="hero">
       <p class="eyebrow"><span class="dot"></span> Live from India's official scheme portals</p>
       <h1>Every government scheme<br />for your <em>startup</em>, in one place.</h1>
@@ -158,6 +162,22 @@
     </section>
   </main>
 
+  <main id="viewNews" class="news" hidden>
+    <section class="n-hero">
+      <p class="eyebrow"><span class="dot"></span> <span id="newsUpdated">Updated every 6 hours</span></p>
+      <h1>What's happening in <em>Indian startups</em>.</h1>
+      <p class="lede">Funding rounds, IPOs, acquisitions and policy moves from India's startup press. Every story links to the original article.</p>
+    </section>
+    <div class="n-bar">
+      <div class="chips" id="newsTopics"></div>
+      <div class="chips" id="newsSources"></div>
+    </div>
+    <div class="n-lead" id="newsLead"></div>
+    <div class="n-grid" id="newsGrid"></div>
+    <div class="empty" id="newsEmpty" hidden><p class="empty-t">No stories here yet.</p><p>Try another topic or source.</p></div>
+    <p class="n-credit" id="newsCredit"></p>
+  </main>
+
   <footer class="foot">
     <span>SchemeScout</span>
     <span id="footMeta"></span>
@@ -179,6 +199,7 @@
   <div class="toast" id="toast" role="status"></div>
 
   <script src="data.js"></script>
+  <script src="news.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -89,9 +89,11 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .brand-mark { width: 28px; height: 28px; border-radius: 9px; background: var(--accent); display: grid; place-items: center; }
 .brand-mark svg { width: 20px; height: 20px; stroke: var(--accent-ink); stroke-width: 2.6; }
 .nav-links { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+#themeBtn { margin-left: auto; flex: none; }
+.nav-links + #themeBtn { margin-left: 0; }
 .nav-links a, .nav-links .link-btn { padding: 8px 14px; border-radius: 999px; text-decoration: none; color: var(--ink-2); font-size: 14px; transition: .2s; }
 .nav-links a:hover, .nav-links .link-btn:hover { color: var(--ink); background: var(--card-hi); }
-.link-btn { background: none; border: 0; padding: 0; color: var(--ink-2); font-size: 14px; }
+.link-btn { white-space: nowrap; background: none; border: 0; padding: 0; color: var(--ink-2); font-size: 14px; }
 .link-btn:hover { color: var(--ink); }
 .pill-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; margin-left: 4px; border-radius: 99px; background: var(--card-hi); border: 1px solid var(--line); font-size: 11px; }
 .icon-btn {
@@ -252,6 +254,52 @@ mark { background: color-mix(in srgb, var(--accent) 40%, transparent); color: in
 .p-note { color: var(--ink-3); font-size: 14px; margin: 0 0 16px; }
 .states .portal { padding: 14px 16px; }
 
+/* ---------- view tabs ---------- */
+.view-tabs { display: flex; gap: 4px; padding: 4px; margin-left: 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+.view-tabs a { display: inline-flex; align-items: center; gap: 7px; padding: 7px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; text-decoration: none; color: var(--ink-2); transition: .2s var(--ease); }
+.view-tabs a:hover { color: var(--ink); }
+.view-tabs a.on { background: var(--ink); color: var(--bg); }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--coral); animation: pulse 2s infinite; }
+body.on-news .nav-links { display: none; }
+body.on-news .nav-links + #themeBtn { margin-left: auto; }
+
+/* ---------- news ---------- */
+.news { width: min(1180px, calc(100% - 28px)); margin: 0 auto; padding-bottom: 80px; }
+.n-hero { padding: 72px 0 28px; text-align: center; }
+.n-hero h1 { max-width: 16ch; }
+.n-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 0 0 22px; position: sticky; top: 82px; z-index: 5; padding: 10px 0; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(10px); }
+.n-lead:empty { display: none; }
+.n-lead { margin-bottom: 14px; }
+.story { position: relative; display: flex; flex-direction: column; border-radius: var(--r-lg); overflow: hidden; background: var(--card); border: 1px solid var(--line); text-decoration: none; transition: transform .35s var(--ease), border-color .25s; animation: rise .5s var(--ease) both; }
+.story:hover { transform: translateY(-3px); border-color: var(--line-hi); }
+.story:hover .s-title { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.s-img { aspect-ratio: 16 / 9; background: linear-gradient(135deg, color-mix(in srgb, var(--violet) 45%, var(--bg-2)), color-mix(in srgb, var(--coral) 35%, var(--bg-2))); overflow: hidden; }
+.s-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease); }
+.story:hover .s-img img { transform: scale(1.04); }
+.s-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.s-meta { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-3); }
+.s-src { font-weight: 600; color: var(--ink); }
+.s-title { font-size: 17px; line-height: 1.3; letter-spacing: -.015em; margin: 0; font-weight: 600; color: var(--ink); }
+.s-sum { font-size: 14px; color: var(--ink-2); margin: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.s-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
+.s-tags span { font-size: 11.5px; padding: 3px 9px; border-radius: 99px; border: 1px solid var(--line); color: var(--ink-2); }
+.n-lead .story { display: grid; grid-template-columns: 1.35fr 1fr; }
+.n-lead .s-img { aspect-ratio: auto; min-height: 320px; }
+.n-lead .s-body { padding: 30px; justify-content: center; gap: 12px; }
+.n-lead .s-title { font-size: clamp(24px, 3vw, 34px); line-height: 1.12; letter-spacing: -.03em; }
+.n-lead .s-sum { font-size: 16px; -webkit-line-clamp: 5; }
+.n-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.n-credit { margin-top: 28px; font-size: 13px; color: var(--ink-3); text-align: center; }
+.n-credit a { color: var(--ink-2); }
+@media (max-width: 760px) {
+  .n-lead .story { grid-template-columns: 1fr; }
+  .n-lead .s-img { min-height: 0; aspect-ratio: 16 / 9; }
+  .n-lead .s-body { padding: 18px; }
+  .view-tabs { margin-left: auto; }
+  .view-tabs a { padding: 7px 12px; }
+  .n-bar { top: 74px; }
+}
+
 /* ---------- about / footer ---------- */
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 20px 0 80px; }
 .about > div { padding: 28px; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--card); }
@@ -313,11 +361,18 @@ mark { background: color-mix(in srgb, var(--accent) 40%, transparent); color: in
   .filters { position: fixed; inset: auto 10px 10px; top: auto; z-index: 45; max-height: 78vh; transform: translateY(115%); visibility: hidden; backdrop-filter: none; transition: transform .4s var(--ease), visibility .4s; background: var(--bg-2); box-shadow: var(--shadow); }
   .filters.open { transform: none; visibility: visible; }
   .only-mobile { display: grid; }
+  .nav-links a { display: none; }
+  .nav { padding-right: 8px; }
   .about { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   .hero { padding-top: 56px; }
   .nav-links a { display: none; }
+  .brand { font-size: 0; gap: 0; }
+  .view-tabs { margin-left: 4px; }
+  .view-tabs a { padding: 6px 10px; font-size: 13px; }
+  .nav { gap: 6px; padding-left: 10px; }
+  .nav-links .link-btn { padding: 8px 6px; font-size: 13px; }
   .nav { gap: 8px; }
   [data-theme="light"] .bg-mesh { opacity: .35; }
   .search-xl kbd { display: none; }

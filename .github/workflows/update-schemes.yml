@@ -1,10 +1,11 @@
-name: Update schemes and deploy site
+name: Update schemes, news and deploy site
 
 # Re-scrapes government scheme portals every day so newly released schemes
 # show up on the site (marked "New"), then redeploys the site to GitHub Pages.
 on:
   schedule:
-    - cron: "30 0 * * *"   # every day at 06:00 IST
+    - cron: "30 0 * * *"   # schemes + news, every day at 06:00 IST
+    - cron: "15 */6 * * *" # news only, every 6 hours
   workflow_dispatch:        # "Run workflow" button in the Actions tab
   push:
     branches: [main]
@@ -31,18 +32,28 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Scrape schemes
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '30 0 * * *'
         run: python scraper/scrape.py --workers 3 | tee scrape.log
+      - name: Scrape startup news
+        # a news failure should not block the scheme update
+        continue-on-error: true
+        run: python scraper/news.py
       - name: Commit updated data
         run: |
-          if git diff --quiet -- data site/data.js; then
-            echo "No scheme changes today."
+          if git diff --quiet -- data site/data.js site/news.js; then
+            echo "No changes."
             exit 0
           fi
           git config user.name  "schemescout-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          NEW=$(grep -m1 -o 'New since last run: [0-9]*' scrape.log | grep -o '[0-9]*$' || echo 0)
-          git add data site/data.js
-          git commit -m "Update schemes data ($(date -u +%Y-%m-%d), $NEW new)"
+          git add data site/data.js site/news.js
+          if [ -f scrape.log ]; then
+            NEW=$(grep -m1 -o 'New since last run: [0-9]*' scrape.log | grep -o '[0-9]*$' || echo 0)
+            MSG="Update schemes and news ($(date -u +%Y-%m-%d), $NEW new schemes)"
+          else
+            MSG="Update startup news ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+          fi
+          git commit -m "$MSG"
           git push
 
   deploy:

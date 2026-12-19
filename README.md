@@ -6,6 +6,7 @@ A searchable website of central and state government schemes for startups and sm
 startup-schemes/
 ├── scraper/
 │   ├── scrape.py           # the scraper (Python 3.9+, needs `requests`)
+│   ├── news.py             # startup news from publisher RSS feeds
 │   └── seed_schemes.json   # hand-checked core programmes (DPIIT 80-IAC, AIM, NIDHI, TIDE 2.0)
 ├── .github/workflows/update-schemes.yml   # daily auto-update + deploy
 ├── data/schemes.json       # scraped dataset (456 schemes, full details)
@@ -33,6 +34,10 @@ To put it online, upload the `site/` folder to any static host (GitHub Pages, Ne
 One-time setup: in the repo go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. Then open the **Actions** tab, pick "Update schemes and deploy site" and click **Run workflow** once. The site will be live at `https://<your-username>.github.io/SchemeScout/`.
 
 Safety nets: if the portal blocks the scraper and it gets less than 60% of the previous schemes, the run stops without touching the data, and the site keeps serving the last good copy. If one scheme's details fail to load, the previous details are kept.
+
+## Startup news tab
+
+The **News** tab (`#news`) shows the latest Indian startup headlines: funding rounds, IPOs, acquisitions, results and policy. `scraper/news.py` reads the public RSS feeds of Inc42, Entrackr and YourStory (YourStory is filtered to startup and business stories), tags each story by topic, and writes `data/news.json` and `site/news.js`. It keeps only the headline, a short excerpt, the image and a link, so readers go to the publisher for the full story. The GitHub Action refreshes it every 6 hours. Run it by hand with `python scraper/news.py`.
 
 ## Apply links
 

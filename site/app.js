@@ -324,6 +324,64 @@
     $("#statePortalGrid").innerHTML = rows.map(r => `<a class="portal" href="${esc(r.url)}" target="_blank" rel="noopener">${arrowSvg}<b>${esc(r.st)}</b><small>${esc(r.h)} · used by ${r.n} schemes</small></a>`).join("");
   })();
 
+  /* ---------- news ---------- */
+  const NEWS = (window.NEWS_DATA && window.NEWS_DATA.stories) || [];
+  const nState = { topic: "", source: "" };
+  const ago = iso => {
+    if (!iso) return "";
+    const m = Math.round((Date.now() - new Date(iso)) / 6e4);
+    if (m < 60) return `${Math.max(1, m)}m ago`;
+    if (m < 1440) return `${Math.round(m / 60)}h ago`;
+    if (m < 10080) return `${Math.round(m / 1440)}d ago`;
+    return new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+  };
+  const story = (n, i = 0) => `<a class="story" href="${esc(n.link)}" target="_blank" rel="noopener" style="animation-delay:${Math.min(i, 12) * 25}ms">
+      <div class="s-img">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div>
+      <div class="s-body">
+        <div class="s-meta"><span class="s-src">${esc(n.source)}</span><span>·</span><time datetime="${esc(n.date || "")}">${esc(ago(n.date))}</time></div>
+        <h3 class="s-title">${esc(n.title)}</h3>
+        <p class="s-sum">${esc(n.summary)}</p>
+        <div class="s-tags">${(n.topics || []).map(t => `<span>${esc(t)}</span>`).join("")}</div>
+      </div>
+    </a>`;
+  function renderNews() {
+    const list = NEWS.filter(n => (!nState.topic || (n.topics || []).includes(nState.topic)) && (!nState.source || n.source === nState.source));
+    const lead = !nState.topic && !nState.source ? list.find(n => n.image) : null;
+    $("#newsLead").innerHTML = lead ? story(lead) : "";
+    $("#newsGrid").innerHTML = list.filter(n => n !== lead).map(story).join("");
+    $("#newsEmpty").hidden = list.length > 0;
+  }
+  (() => {
+    const tc = new Map(); NEWS.forEach(n => (n.topics || []).forEach(t => tc.set(t, (tc.get(t) || 0) + 1)));
+    const chip = (attr, v, label, on) => `<button class="chip ${on ? "on" : ""}" data-${attr}="${esc(v)}">${esc(label)}</button>`;
+    $("#newsTopics").innerHTML = chip("topic", "", "All news", true) + [...tc.entries()].sort((a, b) => b[1] - a[1]).map(([t]) => chip("topic", t, t)).join("");
+    const srcs = [...new Set(NEWS.map(n => n.source))];
+    $("#newsSources").innerHTML = chip("source", "", "All sources", true) + srcs.map(x => chip("source", x, x)).join("");
+    const bind = (el, key) => el.onclick = e => {
+      const b = e.target.closest(".chip"); if (!b) return;
+      el.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
+      nState[key] = b.dataset[key]; renderNews();
+    };
+    bind($("#newsTopics"), "topic"); bind($("#newsSources"), "source");
+    const nd = window.NEWS_DATA;
+    if (nd && nd.generatedAt) $("#newsUpdated").textContent = `Updated ${ago(nd.generatedAt)} · refreshed every 6 hours`;
+    $("#newsCredit").innerHTML = "Headlines from " + ((nd && nd.sources) || []).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(", ") + ". Stories belong to their publishers.";
+    document.getElementById("viewNews").addEventListener("error", e => { if (e.target.tagName === "IMG") e.target.remove(); }, true);
+    renderNews();
+  })();
+
+  /* ---------- views ---------- */
+  function showView() {
+    const news = location.hash === "#news";
+    $("#viewNews").hidden = !news; $("#viewSchemes").hidden = news;
+    document.body.classList.toggle("on-news", news);
+    $("#tabNews").classList.toggle("on", news); $("#tabSchemes").classList.toggle("on", !news);
+    $("#tabNews").setAttribute("aria-selected", news); $("#tabSchemes").setAttribute("aria-selected", !news);
+    if (news || location.hash === "#top") scrollTo(0, 0);
+  }
+  addEventListener("hashchange", showView);
+  showView();
+
   /* ---------- boot ---------- */
   persistSaved();
   render();
