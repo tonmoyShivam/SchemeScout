@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:03:46+00:00",
+ "generatedAt": "2026-12-20T17:16:53+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,19 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "0f79dfe1c811",
+   "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+   "link": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+   "source": "YourStory",
+   "date": "2026-12-20T12:00:37+00:00",
+   "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
+   "image": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/AI6-1797757060537.jpg",
+   "topics": [
+    "Funding",
+    "Policy"
+   ]
+  },
   {
    "id": "5d709f9d2d34",
    "title": "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
@@ -731,19 +744,6 @@
    "date": "2026-12-17T11:19:16+00:00",
    "summary": "Hyderabad-based climate-risk intelligence and insurance technology startup Plutas.ai has raised Rs 12.5 crore in a seed funding round led by Next Bharat Ventures (NBV). The company will use the fresh capital to develop new parametric…",
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/plutos-2026-12-17-16-48-46.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "68af7e59115e",
-   "title": "YourNest VC leads Rs 10 Cr round in clean energy startup Hylan Power One",
-   "link": "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053",
-   "source": "Entrackr",
-   "date": "2026-12-17T08:41:18+00:00",
-   "summary": "Bengaluru-based deeptech startup Hylan Power One has raised Rs 10 crore in a funding round led by YourNest Venture Capital, with participation from Theia Ventures. The investment marks the second deal from YourNest’s recently launched Rs…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/hylan-2026-12-17-13-59-02.png",
    "topics": [
     "Funding",
     "AI & Deep Tech"
