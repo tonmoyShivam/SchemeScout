@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:36:27+00:00",
+ "generatedAt": "2026-12-20T12:03:46+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,39 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "5d709f9d2d34",
+   "title": "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
+   "link": "https://yourstory.com/2026/12/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india",
+   "source": "YourStory",
+   "date": "2026-12-20T09:28:14+00:00",
+   "summary": "Honda Cars India President and CEO Toshiyuki Yanagisawa believes addressing concerns around ownership experience will be important for the market to grow at a faster pace.",
+   "image": "https://images.yourstory.com/cs/2/f49f80307d7911eaa66f3b309d9a28f5/Imagelhpo-1719117662418.jpg",
+   "topics": [
+    "Funding",
+    "People"
+   ]
+  },
+  {
+   "id": "99397c9f36c5",
+   "title": "Lenskart, Zoho, OYO founders join India's National Startup Advisory Council",
+   "link": "https://yourstory.com/2026/12/national-startup-advisory-council-members-2026",
+   "source": "YourStory",
+   "date": "2026-12-20T09:11:18+00:00",
+   "summary": "From startup founders to an ISRO astronaut, Peyush Bansal, Ritesh Agarwal, Sridhar Vembu, and Shubhanshu Shukla join India’s National Startup Advisory Council.",
+   "image": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/AI5-1797755957200.jpg",
+   "topics": []
+  },
+  {
+   "id": "ed4fd2654f0b",
+   "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+   "link": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+   "source": "Inc42",
+   "date": "2026-12-20T05:30:35+00:00",
+   "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/atomberg-Outline-Design-ftr.jpg",
+   "topics": []
+  },
   {
    "id": "3b6cafc54a05",
    "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
@@ -711,41 +744,6 @@
    "date": "2026-12-17T08:41:18+00:00",
    "summary": "Bengaluru-based deeptech startup Hylan Power One has raised Rs 10 crore in a funding round led by YourNest Venture Capital, with participation from Theia Ventures. The investment marks the second deal from YourNest’s recently launched Rs…",
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/hylan-2026-12-17-13-59-02.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "42b7d5ea0c95",
-   "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
-   "link": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
-   "source": "Entrackr",
-   "date": "2026-12-17T08:19:59+00:00",
-   "summary": "Rio Innobev, the company behind the RIO-branded beverages, is set to raise Rs 41.26 crore (approximately $4.5 million) from S.R. Foundation after a gap of over 1.5 years. In April 2025, the company raised Rs 10 crore in a pre-Series A…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/rio-2026-12-17-11-30-52.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "95fcc8a30a0d",
-   "title": "Artha Venture Fund II closes at Rs 619 Cr",
-   "link": "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444",
-   "source": "Entrackr",
-   "date": "2026-12-17T06:23:44+00:00",
-   "summary": "Artha Group has announced the final close of its second early-stage micro venture capital fund, Artha Venture Fund II (AVF II), at Rs 619 crore, exceeding its initial target of Rs 500 crore by 24%. The fund also had a green-shoe option of…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2025/10/14/artha-2025-10-14-11-51-21.png",
-   "topics": []
-  },
-  {
-   "id": "ab30630d41b9",
-   "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
-   "link": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
-   "source": "Entrackr",
-   "date": "2026-12-17T06:11:12+00:00",
-   "summary": "Semiconductor processor design startup InCore Semiconductors has raised funding in its Series A round, with ENRISSION INDIA CAPITAL joining the round as a new investor. Existing investor Peak XV Partners also participated. The…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/incore-2026-12-17-11-00-37.png",
    "topics": [
     "Funding",
     "AI & Deep Tech"
