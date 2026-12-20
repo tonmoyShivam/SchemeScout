@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:52:59+00:00",
+ "generatedAt": "2026-12-20T04:53:30+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,54 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "c1f0e243ac5a",
+   "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
+   "link": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+   "source": "Inc42",
+   "date": "2026-12-20T03:30:37+00:00",
+   "summary": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/New-Unicorn-YIR-Ftr-100.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "3aa99aaf8a4b",
+   "title": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+   "link": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/",
+   "source": "Inc42",
+   "date": "2026-12-20T03:30:22+00:00",
+   "summary": "When IBM introduced PCs to businesses in 1982, Kanwal Rekhi saw an opportunity few at the time considered worth pursuing:…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-13.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "d33bea50fcf2",
+   "title": "Indian Startup IPO Tracker 2026",
+   "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "source": "Inc42",
+   "date": "2026-12-19T23:41:54+00:00",
+   "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/01/FTR-2-100.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "dcee22a0a1d8",
+   "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
+   "link": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
+   "source": "Inc42",
+   "date": "2026-12-19T23:31:07+00:00",
+   "summary": "Update | December 20, 2026, 05:01 IST Weeks after PhysicsWallah’s (PW) board approved the acquisition of a stake in College…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/PhysicsWallah-IPO-ftr-2-1.jpg",
+   "topics": [
+    "M&A"
+   ]
+  },
   {
    "id": "6f72c87690aa",
    "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
@@ -662,7 +710,7 @@
    "link": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
    "source": "Entrackr",
    "date": "2026-12-17T08:19:59+00:00",
-   "summary": "Rio Innobev, the company behind the RIO-branded beverages, is set to raise Rs 41.26 crore (approximately $4.5 million) from S.R. Foundation after a gap of over 1.5 years.In April 2025, the company raised Rs 10 crore in a pre-Series A…",
+   "summary": "Rio Innobev, the company behind the RIO-branded beverages, is set to raise Rs 41.26 crore (approximately $4.5 million) from S.R. Foundation after a gap of over 1.5 years. In April 2025, the company raised Rs 10 crore in a pre-Series A…",
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/rio-2026-12-17-11-30-52.png",
    "topics": [
     "Funding"
@@ -701,55 +749,6 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/06/30/fibe-2026-06-30-14-03-15.png",
    "topics": [
     "IPO & Markets"
-   ]
-  },
-  {
-   "id": "e49b9bf6ea01",
-   "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero at Rs 600 Cr valuation",
-   "link": "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180",
-   "source": "Entrackr",
-   "date": "2026-12-17T05:14:43+00:00",
-   "summary": "Ice cream maker Kwality Wall’s (India) Limited has entered into definitive agreements to acquire a 63.7% stake in SKKY Desserts, the parent company of wellness ice cream brand Go Zero, at a pre-money valuation of Rs 600 crore. The…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/17/kwality-2026-12-17-09-55-13.png",
-   "topics": [
-    "M&A"
-   ]
-  },
-  {
-   "id": "3f926fc86ec9",
-   "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
-   "link": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
-   "source": "Entrackr",
-   "date": "2026-12-17T03:30:37+00:00",
-   "summary": "Lab-grown diamond jewellery brand Jewelbox has raised $3.9 million in a Series A funding round led by Physis Capital. Midamas Jewellery, IPV and existing investor V3 Ventures also participated in the round. Prior to this round, the…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/16/jewelbox-2026-12-16-18-08-33.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "e2fd4ffa4796",
-   "title": "CoinDCX appoints Mridul Gupta as CEO, Sumit Gupta steps back from daily operations",
-   "link": "https://entrackr.com/snippets/coindcx-appoints-mridul-gupta-as-ceo-co-founder-sumit-gupta-moves-away-from-daily-operations-12915856",
-   "source": "Entrackr",
-   "date": "2026-12-16T13:16:02+00:00",
-   "summary": "Cryptocurrency exchange CoinDCX has appointed its chief operating officer (COO), Mridul Gupta, as its new chief executive officer (CEO), marking a leadership transition at the crypto unicorn. Cofounder Sumit Gupta will step back from the…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/16/coindcx-2026-12-16-18-42-29.png",
-   "topics": [
-    "People"
-   ]
-  },
-  {
-   "id": "6cde80273c13",
-   "title": "Decoding: Green Aero’s valuation surges nearly 6X to Rs 575 Cr in Series A; founder stake falls below 50%",
-   "link": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245",
-   "source": "Entrackr",
-   "date": "2026-12-16T10:30:01+00:00",
-   "summary": "Aerospace startup Green Aero has raised Rs 135.69 crore in its Series A funding round led by Crane Ventures, with participation from 3one4 Capital existing investors pi Ventures and Antler, among others. To understand the dynamics of the…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/16/greeareo-2026-12-16-13-10-26.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
    ]
   }
  ]
