@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:53:30+00:00",
+ "generatedAt": "2026-12-20T05:36:27+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,18 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "3b6cafc54a05",
+   "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+   "link": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+   "source": "YourStory",
+   "date": "2026-12-20T05:13:22+00:00",
+   "summary": "Two major bank accounts have been defrauded. One belongs to the BCCI, from which Rs 3.5 crore was siphoned off, while the other is linked to the Maharashtra government's Chief Minister Gram Sadak Yojana, involving Rs 88 crore.",
+   "image": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/cybersecurityphishing-1795178733159.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
   {
    "id": "c1f0e243ac5a",
    "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
@@ -737,18 +749,6 @@
    "topics": [
     "Funding",
     "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "05537e510431",
-   "title": "Fibe shares list at discount to IPO price on NSE and BSE",
-   "link": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
-   "source": "Entrackr",
-   "date": "2026-12-17T05:37:06+00:00",
-   "summary": "Digital lending platform Fibe made a muted debut on the stock exchanges on Thursday, with its shares listing at a discount to the IPO issue price on both NSE and BSE. The shares opened at Rs 177.95 on the NSE, against the issue price of Rs…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/06/30/fibe-2026-06-30-14-03-15.png",
-   "topics": [
-    "IPO & Markets"
    ]
   }
  ]
