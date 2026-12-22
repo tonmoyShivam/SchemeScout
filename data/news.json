@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:54:43+00:00",
+ "generatedAt": "2026-12-22T22:59:56+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,41 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "54ef8e966773",
+   "title": "Astrotalk brings ‘kundali’ screening into employee recruitment",
+   "link": "https://entrackr.com/news/astrotalk-brings-kundali-screening-into-employee-recruitment-12937794",
+   "source": "Entrackr",
+   "date": "2026-12-22T16:04:57+00:00",
+   "summary": "Astrology platform Astrotalk has introduced a recruitment initiative called ‘Kundali Se Naukri’, under which candidates are required to submit their date, time and place of birth as part of the application process. According to the…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/astrotalk-2026-12-22-20-52-51.png",
+   "topics": []
+  },
+  {
+   "id": "f8d338bf7e5c",
+   "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
+   "link": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
+   "source": "Inc42",
+   "date": "2026-12-22T14:50:53+00:00",
+   "summary": "India’s deeptech ecosystem is entering a critical phase, with startups across space, semiconductors, defence and robotics moving from technology development…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Deeptech-Outlook-2027-ftr0.jpg",
+   "topics": [
+    "Results",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "aff2f2dd850f",
+   "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
+   "link": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
+   "source": "Inc42",
+   "date": "2026-12-22T14:33:07+00:00",
+   "summary": "The Securities and Exchange Board of India (SEBI) has reduced the minimum application size for bidding of SME IPOs to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/SEBI-task-force-featured.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
   {
    "id": "5d0810fe3e38",
    "title": "Centre Summons Meta Officials Over Content Takedown",
@@ -91,7 +126,7 @@
   },
   {
    "id": "a7cd6a13346c",
-   "title": "BlueGreen Ventures Makes First Fund Investment In Battery Smart",
+   "title": "BlueGreen Ventures Makes Maiden Investment In IPO-Bound Battery Smart",
    "link": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/",
    "source": "Inc42",
    "date": "2026-12-22T10:54:15+00:00",
@@ -378,7 +413,7 @@
    "link": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
    "source": "Inc42",
    "date": "2026-12-22T06:30:51+00:00",
-   "summary": "IPO-bound insurtech startup Acko raised ₹550 Cr through a rights issue earlier this year, with existing investor General Atlantic contributing…",
+   "summary": "IPO-bound insurance company Acko raised ₹550 Cr through a rights issue earlier this year, with existing investor General Atlantic contributing…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/04/Acko-feature.png",
    "topics": [
     "Funding",
@@ -710,43 +745,6 @@
    "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
    "topics": [
     "Funding"
-   ]
-  },
-  {
-   "id": "d9f9f0621ba4",
-   "title": "Purplle’s FY26 Loss Widens 40% To ₹97 Cr, Revenue Jumps 42% YoY",
-   "link": "https://inc42.com/buzz/purple-fy26-net-loss-surges-40-yoy-to-near-%e2%82%b9100-cr-revenue-jumps-42/",
-   "source": "Inc42",
-   "date": "2026-12-21T07:44:28+00:00",
-   "summary": "Beauty and personal care etailer Purplle’s net loss surged more than 40% to ₹97.3 Cr in FY26 from ₹69.4 Cr…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Purplle-WTF-ftr.jpg",
-   "topics": [
-    "Results"
-   ]
-  },
-  {
-   "id": "70bbce2fdd93",
-   "title": "IPO-Bound Battery Smart Posts ₹280.1 Cr Loss In FY26, Revenue Rises 33% YoY",
-   "link": "https://inc42.com/buzz/ipo-bound-battery-smart-posts-%e2%82%b9280-1-cr-loss-in-fy26-revenue-rises-33-yoy/",
-   "source": "Inc42",
-   "date": "2026-12-21T07:39:30+00:00",
-   "summary": "Tiger Global-backed EV infrastructure startup Battery Smart reported a consolidated net loss of ₹280.1 Cr in FY26, widening marginally from…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-Smart-WTF-ftr.jpg",
-   "topics": [
-    "IPO & Markets",
-    "Results"
-   ]
-  },
-  {
-   "id": "b6030d70fedc",
-   "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
-   "link": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
-   "source": "Inc42",
-   "date": "2026-12-21T07:01:38+00:00",
-   "summary": "OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/09/openai-lawsuit-featured.png",
-   "topics": [
-    "AI & Deep Tech"
    ]
   }
  ]
