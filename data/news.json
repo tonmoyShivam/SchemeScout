@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:01:38+00:00",
+ "generatedAt": "2026-12-22T00:28:43+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,44 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "dd976f92d217",
+   "title": "Nazara founder Nitish Mittersain offloads 2.42% stake worth Rs 350 Cr after exiting board",
+   "link": "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624",
+   "source": "Entrackr",
+   "date": "2026-12-21T18:34:09+00:00",
+   "summary": "Nazara Technologies founder Nitish Mittersain has offloaded a 2.42% stake in the gaming company for around Rs 350 crore through bulk deal n the BSE. According to exchange data, Mittersain sold 93.2 lakh shares at Rs 375 apiece through his…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/05/13/nazara-2026-05-13-10-40-02.png",
+   "topics": [
+    "Funding",
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "17fdf0bc40a6",
+   "title": "IIT Delhi incubator startups raise over $120 Mn since April 2025",
+   "link": "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214",
+   "source": "Entrackr",
+   "date": "2026-12-21T15:37:17+00:00",
+   "summary": "Startups incubated by the Foundation for Innovation and Technology Transfer (FITT) at IIT Delhi have raised over $120 million since April 2025. During this period, 13 IIT Delhi professors launched deeptech startups through FITT. Of the 233…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/21/fitt-2026-12-21-21-04-21.png",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "6b3a75206301",
+   "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
+   "link": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/",
+   "source": "Inc42",
+   "date": "2026-12-21T14:27:10+00:00",
+   "summary": "UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/UPI-Social.jpg",
+   "topics": [
+    "Results"
+   ]
+  },
   {
    "id": "c3326e1e5fd9",
    "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
@@ -709,45 +747,6 @@
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Semiconductor-Funding.jpg",
    "topics": [
     "Policy",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "3fafed0e9da7",
-   "title": "Truecaller to acquire Bengaluru AI startup TaskGenie; Blume Ventures closes Fund V at Rs 2,400 Cr",
-   "link": "https://yourstory.com/2026/12/truecaller-to-acquire-taskgenie-blume-ventures-closes-fund-v-at-rs-2400-cr",
-   "source": "YourStory",
-   "date": "2026-12-19T02:00:00+00:00",
-   "summary": "Caller ID and spam-blocking app Truecaller has agreed to buy TaskGenie, the Bengaluru-based company behind AI call agent hiRobin. In other news, Blume Ventures, an early-stage venture capital firm, eyes bets across deeptech, AI…",
-   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture1-1797609843988.png",
-   "topics": [
-    "M&A",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "414f2fa6e19f",
-   "title": "Keep Sensitive Data Away From Frontier LLMs: Ex-Infosys CEO Vishal Sikka",
-   "link": "https://inc42.com/buzz/keep-sensitive-data-away-from-frontier-llms-ex-infosys-ceo-vishal-sikka/",
-   "source": "Inc42",
-   "date": "2026-12-18T20:09:50+00:00",
-   "summary": "Former Infosys CEO and Hang Ten Systems founder Vishal Sikka has urged businesses and startups to opt for on-premise open-weight…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FT-13.png",
-   "topics": [
-    "AI & Deep Tech",
-    "People"
-   ]
-  },
-  {
-   "id": "e4d7d1379133",
-   "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
-   "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
-   "source": "YourStory",
-   "date": "2026-12-18T15:44:24+00:00",
-   "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/WeeklyFundingRoundupNewLogo1-1739546168054.jpg",
-   "topics": [
-    "Funding",
     "AI & Deep Tech"
    ]
   }
