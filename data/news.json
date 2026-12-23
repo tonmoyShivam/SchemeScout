@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T05:53:59+00:00",
+ "generatedAt": "2026-12-23T06:45:59+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,28 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "16006f77599a",
+   "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
+   "link": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
+   "source": "Inc42",
+   "date": "2026-12-23T06:16:10+00:00",
+   "summary": "Jio Financial Services (JFS) and German insurance major Allianz have infused ₹200 Cr into their 50:50 joint venture, Allianz Jio…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Jio-Financial-Services-feature.png",
+   "topics": []
+  },
+  {
+   "id": "cacad04ce469",
+   "title": "Can India’s AI Instinct Find Its Muse?",
+   "link": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/",
+   "source": "Inc42",
+   "date": "2026-12-23T05:30:50+00:00",
+   "summary": "Knowing how to get something done and actually getting it done are two different things. For India’s emerging personal AI…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Personal-AI-Agents-ftr.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
   {
    "id": "259e2560f424",
    "title": "Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident",
@@ -720,30 +742,6 @@
    "topics": [
     "Funding",
     "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "2ba2cecd3d77",
-   "title": "IVF specialist and investor Dr Anjali Malpani passes away",
-   "link": "https://yourstory.com/2026/12/dr-anjali-malpani-passes-away",
-   "source": "YourStory",
-   "date": "2026-12-21T12:22:30+00:00",
-   "summary": "Dr Anjali Malpani, who co-founded Malpani Infertility Clinic with angel investor Dr Aniruddha Malpani in 1990, passed away on December 19.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/AnjaliMalpani1600x900-1797859903021.jpeg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "c3694c15e4a4",
-   "title": "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
-   "link": "https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/",
-   "source": "Inc42",
-   "date": "2026-12-21T12:19:33+00:00",
-   "summary": "The days when almost every other fast-growing startup could attract large investor cheques are over. After multiple instances of corporate…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/final-4.jpg",
-   "topics": [
-    "Funding"
    ]
   }
  ]
