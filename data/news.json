@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:39:40+00:00",
+ "generatedAt": "2026-12-23T22:52:21+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,61 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "bf38f2700a46",
+   "title": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
+   "link": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
+   "source": "Inc42",
+   "date": "2026-12-23T20:45:46+00:00",
+   "summary": "After much back and forth, the Centre has officially postponed the implementation of the proposed merchant discount rate (MDR) on…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-34.jpg",
+   "topics": []
+  },
+  {
+   "id": "0ca129f4d3db",
+   "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
+   "link": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+   "source": "Inc42",
+   "date": "2026-12-23T17:00:15+00:00",
+   "summary": "Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-33.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "66fd974f598d",
+   "title": "Why Less Could Be More For Indian Ecommerce In 2027",
+   "link": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/",
+   "source": "Inc42",
+   "date": "2026-12-23T16:08:24+00:00",
+   "summary": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ecommerce-outlook-2027_-ftr0.jpg",
+   "topics": []
+  },
+  {
+   "id": "2038bed83d94",
+   "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
+   "link": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+   "source": "Inc42",
+   "date": "2026-12-23T14:43:54+00:00",
+   "summary": "Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations. …",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/shoffr_ftr.png",
+   "topics": []
+  },
+  {
+   "id": "7a3d2fbfc749",
+   "title": "Evenflow Brands targets 125% growth, plans IPO by 2029",
+   "link": "https://yourstory.com/2026/12/evenflow-brands-targets-125-growth-plans-ipo-by-2029",
+   "source": "YourStory",
+   "date": "2026-12-23T14:13:27+00:00",
+   "summary": "Evenflow Brands is targeting 125% growth while staying cash-flow positive, expanding employee ownership and exploring acquisitions ahead of a potential 2029 IPO.",
+   "image": "https://images.yourstory.com/cs/2/b87effd06a6611e9ad333f8a4777438f/evenflow-1651731665225.png",
+   "topics": [
+    "IPO & Markets",
+    "M&A"
+   ]
+  },
   {
    "id": "ef37082e759f",
    "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
@@ -73,7 +128,7 @@
    "source": "Entrackr",
    "date": "2026-12-23T12:33:24+00:00",
    "summary": "Electric two-wheeler startup Bounce has raised $27 million (around Rs 240 crore) in an equity funding round led by Belgium-based investment firm Sofina, with participation from Eicher Motors, Razor Capital and existing investors Accel and…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/bounce-infinitty-2026-12-23-19-00-24.png",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/bounce-2026-12-23-22-03-50.png",
    "topics": [
     "Funding"
    ]
@@ -682,66 +737,6 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/bergner-2026-12-22-13-09-02.png",
    "topics": [
     "Funding"
-   ]
-  },
-  {
-   "id": "dd60e0c9ce49",
-   "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
-   "link": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
-   "source": "YourStory",
-   "date": "2026-12-22T07:32:03+00:00",
-   "summary": "From precision actuators to motion systems, this deep-tech startup is tackling the hardware bottleneck in India's push toward embodied AI.",
-   "image": "https://images.yourstory.com/cs/2/21ccd920-843c-11ec-8817-0b5512a0f9d5/1797580217909.jpeg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "24eb200cb37b",
-   "title": "Bergner India raises Rs 250 Cr from A91 Partners",
-   "link": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners",
-   "source": "YourStory",
-   "date": "2026-12-22T07:30:10+00:00",
-   "summary": "Bergner India will utilise this capital for market reach, expansion of manufacturing capabilities and brand enhancement.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/BergnerIndia-1797923729561.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "8ff01f2816c8",
-   "title": "Traya raises $54 Mn from Verlinvest in Series C round",
-   "link": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
-   "source": "Entrackr",
-   "date": "2026-12-22T07:23:01+00:00",
-   "summary": "Hair health startup Traya has raised $54 million (around Rs 500 crore) in its Series C funding round from consumer investment firm Verlinvest. The round comprises 30% primary capital and 70% secondary share purchase, with Verlinvest as the…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/traya-2026-12-22-12-35-07.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "4788956dbc6c",
-   "title": "Hair health startup Traya raises Rs 500 Cr from Verlinvest",
-   "link": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest",
-   "source": "YourStory",
-   "date": "2026-12-22T06:55:22+00:00",
-   "summary": "Traya will use the funds to expand its offline centres across the country, strengthen R&D, and enter international markets.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Traya-FOUNDERS-1797921453563.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "1cffc0b00982",
-   "title": "Acko posts Rs 114 Cr loss in H1 FY27, while listed peers report profits",
-   "link": "https://entrackr.com/fintrackr/acko-posts-rs-114-cr-loss-in-h1-fy27-while-listed-peers-report-profits-12935947",
-   "source": "Entrackr",
-   "date": "2026-12-22T06:52:03+00:00",
-   "summary": "D2C insurer Acko Technology & Services reported a consolidated loss of Rs 114 crore in the first half of FY27, while its insurance revenue stood at Rs 1,664 crore during the six months ended September 30, 2026, according to its draft red…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2025/11/17/acko-2025-11-17-15-03-48.png",
-   "topics": [
-    "Results"
    ]
   }
  ]
