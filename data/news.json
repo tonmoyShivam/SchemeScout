@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T05:57:58+00:00",
+ "generatedAt": "2026-12-24T06:55:42+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -17,6 +17,77 @@
  "count": 60,
  "stories": [
   {
+   "id": "15c34c5d283e",
+   "title": "Shoffr faces co-founder dispute amid cab service suspension",
+   "link": "https://yourstory.com/2026/12/shoffr-faces-co-founder-dispute-amid-cab-service-suspension",
+   "source": "YourStory",
+   "date": "2026-12-24T06:40:13+00:00",
+   "summary": "NCLT has directed Shoffr’s respondents to maintain the existing shareholding pattern in a case filed by co-founder Pranath Sisodiya, with arguments scheduled for January 2027.",
+   "image": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/ShoffrSUVwithPendingLegalNotice-1798092143163.png",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "b6e82a91c7d8",
+   "title": "Five Lasercut raises Rs 20 Cr led by Negen Capital",
+   "link": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070",
+   "source": "Entrackr",
+   "date": "2026-12-24T06:15:30+00:00",
+   "summary": "Five Lasercut Metal Technology, a precision engineering and manufacturing company, has raised Rs 20 crore in a funding round led by Negen Undiscovered Value Fund, managed by Negen Capital. The round comprises Rs 15 crore from Negen…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/fivelasercut-2026-12-24-11-13-55.png",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "dd9023d3cb8d",
+   "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
+   "link": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
+   "source": "Inc42",
+   "date": "2026-12-24T06:15:24+00:00",
+   "summary": "Update | December 24, 2026, 11:00 IST Unacademy cofounders Sumit Jain and Roman Saini have launched Longshot Capital, a venture…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/ftr-28-1.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "9e5660d7ae1e",
+   "title": "Unacademy’s Roman Saini, Sumit Jain launch AI fund Longshot Capital; Gaurav Munjal joins as advisor",
+   "link": "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051",
+   "source": "Entrackr",
+   "date": "2026-12-24T06:10:45+00:00",
+   "summary": "Unacademy co-founder Roman Saini and former Unacademy Test Prep business CEO Sumit Jain have joined hands to launch Longshot Capital, a venture fund focused on artificial intelligence (AI) and deeptech startups. Announcing the development…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/01-2026-12-24-11-34-42.png",
+   "topics": [
+    "AI & Deep Tech",
+    "People"
+   ]
+  },
+  {
+   "id": "2cb080b25afe",
+   "title": "Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
+   "link": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/",
+   "source": "Inc42",
+   "date": "2026-12-24T06:03:19+00:00",
+   "summary": "Accel-backed wealthtech startup Scripbox has filed its DRHP through the confidential route, taking another step towards a public listing. Scripbox…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Scripbox-feature-1.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "6ed6803ccaae",
+   "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+   "link": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+   "source": "Inc42",
+   "date": "2026-12-24T06:02:22+00:00",
+   "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/ai-fraud-featured.png",
+   "topics": []
+  },
+  {
    "id": "7086142ad3e0",
    "title": "India’s EV companies are exploring revenue streams beyond vehicle sales",
    "link": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
@@ -26,6 +97,18 @@
    "image": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/EVAltEarnings1600x900-1798088623374.jpg",
    "topics": [
     "Results"
+   ]
+  },
+  {
+   "id": "75325de1514d",
+   "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
+   "link": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/",
+   "source": "Inc42",
+   "date": "2026-12-24T05:21:55+00:00",
+   "summary": "Shares of MobiKwik, Pine Labs, and Paytm fell up to 6.5% in early trade today after the Centre said yesterday…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/UPI-ftr.jpg",
+   "topics": [
+    "IPO & Markets"
    ]
   },
   {
@@ -651,95 +734,6 @@
    "summary": "India’s cybersecurity watchdog CERT-In has flagged multiple security vulnerabilities across Apple’s ecosystem, warning users of potential exposure to data theft,…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/apple-repair-featured.png",
    "topics": []
-  },
-  {
-   "id": "39d133e7bd6a",
-   "title": "India’s spacetech story took off in 2026. A bigger year lies ahead.",
-   "link": "https://yourstory.com/2026/12/indias-spacetech-story-took-off-in-2026-a-bigger-year-lies-ahead",
-   "source": "YourStory",
-   "date": "2026-12-22T10:27:16+00:00",
-   "summary": "After a landmark year of funding, launches and technology breakthroughs, India’s private space companies are preparing for a bigger 2027. The next test will be turning those achievements into repeatable missions, paying customers and…",
-   "image": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/SpacetechYearender1600x900-1797918995598.jpg",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "72faf3c00128",
-   "title": "Acko Cuts FY26 Loss 30% YoY To ₹226 Cr",
-   "link": "https://inc42.com/buzz/acko-cuts-fy26-loss-30-yoy-to-%e2%82%b9226-cr/",
-   "source": "Inc42",
-   "date": "2026-12-22T10:26:11+00:00",
-   "summary": "IPO-bound insurtech unicorn Acko cut its FY26 net loss by 29.8% to ₹225.9 Cr from ₹321.8 Cr in FY25, according…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/11/ftr-acko.jpg",
-   "topics": [
-    "IPO & Markets",
-    "Results"
-   ]
-  },
-  {
-   "id": "17e4273b60c5",
-   "title": "Startup news and updates: daily roundup (December 22, 2026)",
-   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-22-2026",
-   "source": "YourStory",
-   "date": "2026-12-22T10:01:41+00:00",
-   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Tuesday, December 22, 2026.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "88fb825ec8ef",
-   "title": "Sachin, Binny Bansal Move Madras HC Over ED’s FEMA Notice",
-   "link": "https://inc42.com/buzz/sachin-binny-bansal-move-madras-hc-over-eds-fema-notice/",
-   "source": "Inc42",
-   "date": "2026-12-22T10:00:53+00:00",
-   "summary": "Flipkart cofounders Sachin Bansal and Binny Bansal, along with several investors, have reportedly moved the Madras High Court (HC), challenging…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/02/High-Court-min-2.jpg",
-   "topics": [
-    "Funding",
-    "Policy"
-   ]
-  },
-  {
-   "id": "28b6ea845bf5",
-   "title": "Battery Smart: A Look At Shareholding Pattern & Key Personnel",
-   "link": "https://inc42.com/buzz/battery-smart-a-look-at-shareholding-pattern-key-personnel/",
-   "source": "Inc42",
-   "date": "2026-12-22T09:48:56+00:00",
-   "summary": "Last week, EV battery-swapping startup Battery Smart filed its draft IPO papers with market regulator SEBI for a proposed public…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-Smart-Shareholding-Pattern-ftr.jpg",
-   "topics": [
-    "IPO & Markets",
-    "Policy"
-   ]
-  },
-  {
-   "id": "73865591b794",
-   "title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
-   "link": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%e2%82%b9350-cr-after-board-exit/",
-   "source": "Inc42",
-   "date": "2026-12-22T09:23:50+00:00",
-   "summary": "Nazara’s founder and former CEO Nitish Mittersain sold a combined 2.42% stake in the gaming company for around ₹350 Cr…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Nazara_.jpg",
-   "topics": [
-    "Funding",
-    "People"
-   ]
-  },
-  {
-   "id": "eb8f10d77b81",
-   "title": "Metafin raises Rs 150 Cr in Series B round led by Lightrock",
-   "link": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
-   "source": "Entrackr",
-   "date": "2026-12-22T09:08:18+00:00",
-   "summary": "Rural-focused cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by London-headquartered investment platform Lightrock, with participation from existing investors. The company will use the fresh…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/metafin-2026-12-22-14-37-47.png",
-   "topics": [
-    "Funding"
-   ]
   }
  ]
 }
