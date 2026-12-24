@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:52:21+00:00",
+ "generatedAt": "2026-12-24T05:57:58+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,94 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "7086142ad3e0",
+   "title": "India’s EV companies are exploring revenue streams beyond vehicle sales",
+   "link": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
+   "source": "YourStory",
+   "date": "2026-12-24T05:46:39+00:00",
+   "summary": "From software subscriptions and battery financing to charging and maintenance, EV makers are trying various ways to monetise their growing customer base. As the market expands and competition intensifies, can companies make money from the…",
+   "image": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/EVAltEarnings1600x900-1798088623374.jpg",
+   "topics": [
+    "Results"
+   ]
+  },
+  {
+   "id": "6fe5aa85cd17",
+   "title": "Scripbox files confidential IPO papers with SEBI",
+   "link": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808",
+   "source": "Entrackr",
+   "date": "2026-12-24T04:58:39+00:00",
+   "summary": "Bengaluru-based wealthtech startup Scripbox has filed its confidential draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI). The company filed the draft papers on December 22 under the confidential…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/11/05/scripbox-2026-11-05-11-28-35.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "89fd73f848f9",
+   "title": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+   "link": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753",
+   "source": "Entrackr",
+   "date": "2026-12-24T04:45:10+00:00",
+   "summary": "Building a large-scale artificial intelligence business requires substantial upfront investment in computing infrastructure, research and talent, often well before revenues catch up. For Indian AI startups such as Sarvam AI, developing…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/sarvam-2026-12-24-10-39-36.png",
+   "topics": [
+    "Funding",
+    "Results",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "5ea0502327bb",
+   "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+   "link": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
+   "source": "YourStory",
+   "date": "2026-12-24T04:31:48+00:00",
+   "summary": "The round was led by Mirae Asset Venture Investments (India) and Jungle Ventures, with participation from Aar EM Ventures and Inflexor Ventures.",
+   "image": "https://images.yourstory.com/cs/wordpress/2018/03/yourstory-shopatplaces-funding.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "8b0420f15091",
+   "title": "How a YC-backed founder built a Flightradar24 for Indian trains in a day",
+   "link": "https://yourstory.com/2026/12/yc-backed-founder-built-flightradar24-trains",
+   "source": "YourStory",
+   "date": "2026-12-24T03:30:14+00:00",
+   "summary": "TrainRadar is a Flightradar24-inspired platform for Indian trains. YC-backed founder Sarthak Aggarwal built it in a day using AI.",
+   "image": "https://images.yourstory.com/cs/2/37e5ca70873c11f1b05fb9c57f27e957/TrainRadar1600x9001-1798082588437.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "008710c8dc37",
+   "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
+   "link": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
+   "source": "YourStory",
+   "date": "2026-12-24T03:00:00+00:00",
+   "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business; Bounce, which primarily caters to delivery…",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec16-1798038239621.png",
+   "topics": [
+    "Results",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "84efa692bedf",
+   "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
+   "link": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/",
+   "source": "Inc42",
+   "date": "2026-12-24T02:30:15+00:00",
+   "summary": "The Lopsided 2026 E2W Race No longer playing catch up with rival Ola Electric, Ather raced ahead in 2026. Powered…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-73.png",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
   {
    "id": "bf38f2700a46",
    "title": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
@@ -649,92 +737,6 @@
    "date": "2026-12-22T09:08:18+00:00",
    "summary": "Rural-focused cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by London-headquartered investment platform Lightrock, with participation from existing investors. The company will use the fresh…",
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/metafin-2026-12-22-14-37-47.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "56f98c7a2d56",
-   "title": "A91 Partners Invests ₹250 Cr In Bergner India",
-   "link": "https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/",
-   "source": "Inc42",
-   "date": "2026-12-22T08:58:54+00:00",
-   "summary": "Investment firm A91 Partners has invested ₹250 Cr ($28.5 Mn) in Bergner Impex (India), a premium kitchenware and cookware company,…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Winter_Sale_Updated_Content_Desktop.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "bd6c2ce58ba6",
-   "title": "Solar financing platform Metafin raises Rs 150 Cr in funding round led by Lightrock",
-   "link": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock",
-   "source": "YourStory",
-   "date": "2026-12-22T08:38:55+00:00",
-   "summary": "The company, which aims to power 1 million solar users by 2030, will use the money to deepen its presence in existing states, expand into new regions, and strengthen its team, technology, credit and services.",
-   "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Image9qf0-1733034783687.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "db6a8fd7e616",
-   "title": "Triton Investment Advisors closes second fund at Rs 275 Cr",
-   "link": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320",
-   "source": "Entrackr",
-   "date": "2026-12-22T08:26:56+00:00",
-   "summary": "Triton Investment Advisors LLP, a venture capital firm focused on B2B technology businesses, has closed its second fund, Triton Fund II, at Rs 275 crore, exceeding its target of Rs 240 crore. The fund will invest in post-revenue companies…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/triton-2026-12-22-13-11-52.png",
-   "topics": [
-    "Funding",
-    "Results"
-   ]
-  },
-  {
-   "id": "5d65a9da7858",
-   "title": "Scaler to invest Rs 3,000 Cr over 30 years in AI education, research",
-   "link": "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research",
-   "source": "YourStory",
-   "date": "2026-12-22T08:16:58+00:00",
-   "summary": "The 30-year plan includes a 20-acre campus in Electronic City, along with investments in faculty, research and incubation.",
-   "image": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/CopyofNewPPTTemplates-2026Dec5-1797926524621.jpg",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "628fbef27a76",
-   "title": "Triton Investment Advisors closes Fund II at Rs 275 Cr",
-   "link": "https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore",
-   "source": "YourStory",
-   "date": "2026-12-22T08:01:07+00:00",
-   "summary": "Triton aims to invest in 10-15 B2B tech startups spanning multiple segments with cheque sizes in the range of Rs 15-25 cr in each startup.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/mid-journey-image-1761929625896.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "bfee0f158898",
-   "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
-   "link": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
-   "source": "Inc42",
-   "date": "2026-12-22T07:50:55+00:00",
-   "summary": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Triton-Pradyumna-Dalmia-Feature.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "0179a82edfb0",
-   "title": "A91 Partners invests Rs 250 Cr in Bergner India",
-   "link": "https://entrackr.com/news/a91-partners-invests-rs-250-cr-in-bergner-india-12936167",
-   "source": "Entrackr",
-   "date": "2026-12-22T07:40:19+00:00",
-   "summary": "A91 Partners has invested Rs 250 crore ($27 million) in Bergner Impex (India), the company behind kitchenware brand Bergner India. The investment comprises a primary capital infusion and a secondary share purchase from existing…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/bergner-2026-12-22-13-09-02.png",
    "topics": [
     "Funding"
    ]
