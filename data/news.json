@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:44:41+00:00",
+ "generatedAt": "2026-12-24T22:48:42+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -17,6 +17,134 @@
  "count": 60,
  "stories": [
   {
+   "id": "6e5d216c4b12",
+   "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+   "link": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+   "source": "Inc42",
+   "date": "2026-12-24T16:19:02+00:00",
+   "summary": "India’s physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-ftr.jpg",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "a352e6fea74a",
+   "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+   "link": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+   "source": "Inc42",
+   "date": "2026-12-24T15:28:40+00:00",
+   "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/AI-Agents-ftr.jpg",
+   "topics": [
+    "Funding",
+    "Policy",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "055c68fda532",
+   "title": "How Envoura is building a recycling business beyond textiles",
+   "link": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
+   "source": "YourStory",
+   "date": "2026-12-24T15:28:34+00:00",
+   "summary": "With an operational polyester textile-waste recycling facility in Gujarat that can process 25 tonnes a day, Envoura aims to build a portfolio of industrial ventures focused on material recovery. With India's first-of-its-kind operational…",
+   "image": "https://images.yourstory.com/cs/2/81f42290-b0f5-11ed-aa4d-75d0d1d6c429/1798113144090.jpeg",
+   "topics": []
+  },
+  {
+   "id": "13f19b81ab2f",
+   "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+   "link": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+   "source": "YourStory",
+   "date": "2026-12-24T14:54:05+00:00",
+   "summary": "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.",
+   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/deeptech-F-1-1664291645612.png",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "5cde274e8f6e",
+   "title": "Will Instant Househelp Get Its House In Order In 2027?",
+   "link": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
+   "source": "Inc42",
+   "date": "2026-12-24T14:48:07+00:00",
+   "summary": "India’s app-driven instant home-services market has spent 2026 establishing something that the broader home services industry has struggled to achieve…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Outlook-Instant-Help-Services_Ftr.jpg",
+   "topics": []
+  },
+  {
+   "id": "98a9fbd893ea",
+   "title": "Scripbox files confidential IPO papers with SEBI",
+   "link": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi",
+   "source": "YourStory",
+   "date": "2026-12-24T14:07:16+00:00",
+   "summary": "Scripbox has confidentially filed its draft IPO papers with SEBI, marking a step towards a potential stock market listing.",
+   "image": "https://images.yourstory.com/cs/2/eab8e580-2d6a-11e9-aa97-9329348d4c3e/Imagen3bi1565357835890.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "091780516ba6",
+   "title": "IIT Guwahati, NABARD set up Rs 2.75 Cr fund for Northeast startups",
+   "link": "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359",
+   "source": "Entrackr",
+   "date": "2026-12-24T13:58:36+00:00",
+   "summary": "The Indian Institute of Technology (IIT) Guwahati has partnered with the National Bank for Agriculture and Rural Development (NABARD) to launch a Rs 2.75 crore Catalytic Capital Fund to support early-stage startups across Northeast India…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/iit-guwahati-nabard-2026-12-24-19-28-10.png",
+   "topics": []
+  },
+  {
+   "id": "1ee3d7b9a2a0",
+   "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+   "link": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+   "source": "Inc42",
+   "date": "2026-12-24T13:51:27+00:00",
+   "summary": "Vegan bags and lifestyle brand Zouk has raised ₹135 Cr ($14.5 Mn) in a Series C funding round led by…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zouk-funding-featured-.png",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "dcbee7eb595e",
+   "title": "A Look At IPO-Bound Acko’s Board Room & Captable",
+   "link": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+   "source": "Inc42",
+   "date": "2026-12-24T13:49:25+00:00",
+   "summary": "Acko became the latest unicorn to join the long list of Indian startups making a beeline to the bourses. As…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-acko-1.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "a036941aa224",
+   "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+   "link": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+   "source": "Inc42",
+   "date": "2026-12-24T13:46:56+00:00",
+   "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Cyberattack-ft-1.png",
+   "topics": []
+  },
+  {
+   "id": "ac9b9a81fac6",
+   "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+   "link": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+   "source": "Inc42",
+   "date": "2026-12-24T13:33:06+00:00",
+   "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/01/MoS-Ashwini-Vaishnaw-Feature.png",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
    "id": "37e06c017273",
    "title": "Tamil Nadu backs 13 spacetech startups in first phase of fund",
    "link": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
@@ -27,6 +155,18 @@
    "topics": [
     "Funding",
     "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "2038bed83d94",
+   "title": "[Update] Ride-Hailing Startup Shoffr Shuts Shop",
+   "link": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
+   "source": "Inc42",
+   "date": "2026-12-24T13:21:54+00:00",
+   "summary": "Update | December 24, 18:51 IST Ride-hailing startup Shoffr has ceased operations, its cofounder and CEO Vikas Bardia said in…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/shoffr_ftr.png",
+   "topics": [
+    "People"
    ]
   },
   {
@@ -301,20 +441,8 @@
    "link": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/",
    "source": "Inc42",
    "date": "2026-12-24T05:21:55+00:00",
-   "summary": "Shares of MobiKwik, Pine Labs, and Paytm fell up to 6.5% in early trade today after the Centre said yesterday…",
+   "summary": "Update | December 24, Shares of MobiKwik ended the day 6.13% lower at ₹208.35, while Paytm’s stock fell by 3.66%…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/UPI-ftr.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "6fe5aa85cd17",
-   "title": "Scripbox files confidential IPO papers with SEBI",
-   "link": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808",
-   "source": "Entrackr",
-   "date": "2026-12-24T04:58:39+00:00",
-   "summary": "Bengaluru-based wealthtech startup Scripbox has filed its confidential draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI). The company filed the draft papers on December 22 under the confidential…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/11/05/scripbox-2026-11-05-11-28-35.png",
    "topics": [
     "IPO & Markets"
    ]
@@ -413,16 +541,6 @@
    "date": "2026-12-23T16:08:24+00:00",
    "summary": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ecommerce-outlook-2027_-ftr0.jpg",
-   "topics": []
-  },
-  {
-   "id": "2038bed83d94",
-   "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
-   "link": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
-   "source": "Inc42",
-   "date": "2026-12-23T14:43:54+00:00",
-   "summary": "Electric cab startup Shoffr has halted its services in Bengaluru and Delhi NCR, as per reports and social media observations. …",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/shoffr_ftr.png",
    "topics": []
   },
   {
@@ -617,126 +735,6 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/zouk-2026-12-23-13-23-01.png",
    "topics": [
     "Funding"
-   ]
-  },
-  {
-   "id": "6c712f88ad32",
-   "title": "Evenflow expands ESOP pool to 18.1%, adds another 10% for employees",
-   "link": "https://entrackr.com/snippets/evenflow-expands-esop-pool-to-181-adds-another-10-for-employees-12939202",
-   "source": "Entrackr",
-   "date": "2026-12-23T07:16:16+00:00",
-   "summary": "House of brands startup Evenflow Brands has expanded its employee stock ownership plan (ESOP) pool by another 10%, taking the total pool to around 18.1% of the company's equity. Founder and CEO Utsav Agarwal announced the expansion in a…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/05/12/evenflow-2026-05-12-18-10-24.png",
-   "topics": [
-    "Funding",
-    "IPO & Markets",
-    "People"
-   ]
-  },
-  {
-   "id": "bc1ff208c28b",
-   "title": "BlueGreen Ventures' maiden fund makes first investment in Battery Smart",
-   "link": "https://entrackr.com/snippets/bluegreen-ventures-maiden-fund-makes-first-investment-in-battery-smart-12939227",
-   "source": "Entrackr",
-   "date": "2026-12-23T07:15:40+00:00",
-   "summary": "BlueGreen Ventures' maiden fund, BGV Fund I, has made its first investment in battery swapping startup Battery Smart. The investment marks a continuation of the association between the firm's founding partners and the startup since 2020…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/betterysmart-2026-12-23-12-50-41.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "3c3ecfe8e8cb",
-   "title": "PRISM initiates Rs 2,500 Cr debt repayment using OYO's IPO proceeds",
-   "link": "https://entrackr.com/news/prism-initiates-rs-2500-cr-debt-repayment-using-oyos-ipo-proceeds-12939192",
-   "source": "Entrackr",
-   "date": "2026-12-23T07:13:16+00:00",
-   "summary": "OYO's parent company, Oravel Stays, has informed its lenders that it plans to repay at least Rs 2,500 crore of its debt using the money raised through its IPO. In a regulatory filing dated December 23, the company said it has issued a…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/06/30/prism-2026-06-30-12-54-35.png",
-   "topics": [
-    "Funding",
-    "IPO & Markets",
-    "Policy"
-   ]
-  },
-  {
-   "id": "57931a90d34a",
-   "title": "Gabit launches new health and fitness wearable, Gabit Band",
-   "link": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band",
-   "source": "YourStory",
-   "date": "2026-12-23T06:43:11+00:00",
-   "summary": "AI-led healthtech startup Gabit's wearable tracks fitness, nutrition, sleep and stress, and integrates with its AI-powered health platform. It is available for pre-order at an introductory price of Rs 10,000.",
-   "image": "https://images.yourstory.com/cs/2/8e7cc4102d6c11e9aa979329348d4c3e/WhatsAppImage2026-12-23at11-1798006552956.jpeg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "8cc50594f87f",
-   "title": "PRISM Moves To Pare Debt After IPO",
-   "link": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
-   "source": "Inc42",
-   "date": "2026-12-23T06:40:31+00:00",
-   "summary": "OYO parent Oravel Stays, which operates as PRISM, has issued a notice to lenders to prepay at least ₹2,500 Cr…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Oyo-ftr-1-1.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "16006f77599a",
-   "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
-   "link": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
-   "source": "Inc42",
-   "date": "2026-12-23T06:16:10+00:00",
-   "summary": "Jio Financial Services (JFS) and German insurance major Allianz have infused ₹200 Cr into their 50:50 joint venture, Allianz Jio…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Jio-Financial-Services-feature.png",
-   "topics": []
-  },
-  {
-   "id": "cacad04ce469",
-   "title": "Can India’s AI Instinct Find Its Muse?",
-   "link": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/",
-   "source": "Inc42",
-   "date": "2026-12-23T05:30:50+00:00",
-   "summary": "Knowing how to get something done and actually getting it done are two different things. For India’s emerging personal AI…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Personal-AI-Agents-ftr.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "259e2560f424",
-   "title": "Now, Punjab & Sind Bank Reports Attempted Cybersecurity Incident",
-   "link": "https://inc42.com/buzz/now-punjab-sind-bank-reports-attempted-cybersecurity-incident/",
-   "source": "Inc42",
-   "date": "2026-12-23T05:02:44+00:00",
-   "summary": "Public sector lender Punjab & Sind Bank said it detected an attempted cybersecurity attack, without revealing further information about the…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Cyberattack-ft.png",
-   "topics": []
-  },
-  {
-   "id": "1e789ef5688c",
-   "title": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
-   "link": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
-   "source": "Entrackr",
-   "date": "2026-12-23T04:55:08+00:00",
-   "summary": "Ice cream maker Hocco has raised Rs 460 crore (around $49.5 million) from Belgium-based investment firm Sofina, as it looks to scale its manufacturing and distribution network across India. The transaction includes Rs 290 crore in primary…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2025/09/29/hocco-2025-09-29-10-10-18.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "d4381ca7992c",
-   "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
-   "link": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/",
-   "source": "Inc42",
-   "date": "2026-12-23T04:42:49+00:00",
-   "summary": "US-based VC firm Norwest Venture Partners sold listed media technology company Amagi Media Labs’ shares worth ₹77.3 Cr through a…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/Amagi-Return-1.jpg",
-   "topics": [
-    "IPO & Markets"
    ]
   }
  ]
