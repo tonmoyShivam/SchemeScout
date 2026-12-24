@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T06:55:42+00:00",
+ "generatedAt": "2026-12-24T13:44:41+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,202 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "37e06c017273",
+   "title": "Tamil Nadu backs 13 spacetech startups in first phase of fund",
+   "link": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
+   "source": "YourStory",
+   "date": "2026-12-24T13:26:42+00:00",
+   "summary": "Tamil Nadu has sanctioned funding to 13 spacetech startups, backing indigenous technologies across launch systems, satellites, propulsion and geospatial intelligence.",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/Imageur0e-1798118614407.jpg",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "bf281c90403b",
+   "title": "Credit score and phone could shape car insurance price at Acko",
+   "link": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
+   "source": "YourStory",
+   "date": "2026-12-24T13:19:31+00:00",
+   "summary": "Acko's draft IPO papers show that it prices motor insurance using not only vehicle details but also credit history, app usage, traffic fines and even how price-sensitive a customer is.",
+   "image": "https://images.yourstory.com/cs/2/ebefb4a0b2a011edb86579ca40e04503/Shutterstock04092025Shutterstock116-9-1756985244769.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "db3cba0527ac",
+   "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+   "link": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+   "source": "Inc42",
+   "date": "2026-12-24T13:13:53+00:00",
+   "summary": "The Centre has committed ₹1,214.3 Cr in research, development and innovation (RDI) support to 23 tech companies under the second…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/Deeptech-VC-Ecosystem-Story-social.jpg",
+   "topics": [
+    "Policy",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "ca61937e8649",
+   "title": "Government urges balance between ecommerce boom and buyer protection",
+   "link": "https://yourstory.com/2026/12/govt-urges-balance-between-ecommerce-boom-buyer-protection",
+   "source": "YourStory",
+   "date": "2026-12-24T12:55:42+00:00",
+   "summary": "Food and Consumer Affairs Minister Pralhad Joshi said rising incomes had made consumer protection more pressing, citing a World Bank report that he said showed 500 million people had come out of poverty.",
+   "image": "https://images.yourstory.com/cs/wordpress/2018/01/eCommerce.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "7692195a3a97",
+   "title": "Government begins consultations on online safety for citizens: IT Minister",
+   "link": "https://yourstory.com/2026/12/government-begins-consultations-online-safety-citizens-it-minister",
+   "source": "YourStory",
+   "date": "2026-12-24T12:49:59+00:00",
+   "summary": "The minister listed five groups affected by online harms: children, women, senior citizens, the young generation, and startups and entrepreneurs.",
+   "image": "https://images.yourstory.com/cs/2/a0bad530ce5d11e9a3fb4360e4b9139b/Imageqi4f-1698036284599.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "13b96b86504b",
+   "title": "Gabit Enters Fitness Band Segment With Subscription-Free Tracker",
+   "link": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
+   "source": "Inc42",
+   "date": "2026-12-24T12:02:07+00:00",
+   "summary": "Wearable healthtech startup Gabit has entered the fitness band segment with a screenless tracker, expanding beyond its smart ring business…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Gabit-fitness-band-Ftr.jpg",
+   "topics": []
+  },
+  {
+   "id": "e4b8af7b82b9",
+   "title": "What went wrong at Shoffr? Co-founder Vikas Bardia speaks out",
+   "link": "https://yourstory.com/2026/12/what-went-wrong-at-shoffr-co-founder-vikas-bardia-speaks-out",
+   "source": "YourStory",
+   "date": "2026-12-24T10:29:38+00:00",
+   "summary": "Shoffr co-founder Vikas Bardia attributes the shutdown to cash-flow pressures, an unsuccessful expansion in Hyderabad, Karnataka’s EV tax changes, and a shareholder dispute that hindered fundraising.",
+   "image": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/Imagexvoe-1798011238305.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "03df7fb0f942",
+   "title": "Sarvam’s FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+   "link": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+   "source": "Inc42",
+   "date": "2026-12-24T10:20:17+00:00",
+   "summary": "AI startup Sarvam saw its standalone net loss widen 257.4% to ₹366.1 Cr in the fiscal year FY26 from ₹102.4…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Sarvam-WTF-ftr.jpg",
+   "topics": [
+    "Results",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "8313f03be4f5",
+   "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
+   "link": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
+   "source": "Inc42",
+   "date": "2026-12-24T10:11:45+00:00",
+   "summary": "Five Lasercut, a machinery parts manufacturing startup, has raised ₹20 Cr ($2.2 Mn) in a funding round led by Negen…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Five-Lasercuts-Founders-Feature.png",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "8a4109cd1d14",
+   "title": "INDmoney's operating revenue grows 63% to Rs 269 Cr in FY26",
+   "link": "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101",
+   "source": "Entrackr",
+   "date": "2026-12-24T09:47:52+00:00",
+   "summary": "INDmoney, a wealth management and investment platform, reported a 63% year-on-year (YoY) growth in operating revenue in FY26, while its EBITDA loss narrowed sharply during the year amid improved operating leverage and lower operating…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/indmoney-2026-12-24-15-20-48.png",
+   "topics": [
+    "Funding",
+    "Results"
+   ]
+  },
+  {
+   "id": "b3777c2af8c9",
+   "title": "Ather Soars, Fino Falters: Inside New-Age Tech Stocks’ Divided 2026",
+   "link": "https://inc42.com/features/ather-soars-fino-falters-inside-new-age-tech-stocks-divided-2026/",
+   "source": "Inc42",
+   "date": "2026-12-24T09:39:35+00:00",
+   "summary": "India’s new-age tech stocks had a year of contrasting fortunes in 2026, with investors backing companies that improved their financial…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/2026s-Biggest-Gainers-And-Losers-Year-In-Review-2026-ftr0.jpg",
+   "topics": [
+    "Funding",
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "1790a323f062",
+   "title": "India’s Data Centre Capacity Up Nearly 5X Since 2020 To 1,800 MW: Govt",
+   "link": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt/",
+   "source": "Inc42",
+   "date": "2026-12-24T08:48:44+00:00",
+   "summary": "India’s data centre capacity has increased nearly five-fold from 375 MW in 2020 to around 1,800 MW currently, as the…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/data-centre.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "ae1dbf86bea9",
+   "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
+   "link": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
+   "source": "Entrackr",
+   "date": "2026-12-24T08:28:38+00:00",
+   "summary": "Fragrance-first body care brand Mainrōse has raised Rs 15 crore in a seed funding round led by Unilever Ventures. The fresh capital will be used to develop new products, strengthen product innovation, expand the team and explore new…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/mainrose-2026-12-24-13-57-17.png",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "4b19f83d3e33",
+   "title": "Startup news and updates: daily roundup (December 24, 2026)",
+   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026",
+   "source": "YourStory",
+   "date": "2026-12-24T08:12:55+00:00",
+   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 24, 2026.",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "2016fb7c30b7",
+   "title": "Swara Baby Products crosses Rs 400 Cr revenue in Q2 FY27, profit rises 35%",
+   "link": "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628",
+   "source": "Entrackr",
+   "date": "2026-12-24T07:55:37+00:00",
+   "summary": "Swara Baby Products, a hygiene contract manufacturer, reported a 46% year-on-year (YoY) increase in revenue, crossing Rs 400 crore in the second quarter of FY27. At the same time, its profit after tax (PAT) grew 35% during the quarter. The…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/swara-2026-12-24-12-33-22.png",
+   "topics": [
+    "Policy",
+    "Results"
+   ]
+  },
+  {
+   "id": "a40de3715231",
+   "title": "Palmonas clocks 6X revenue growth to Rs 231 Cr in FY26, ad cost balloons 7X",
+   "link": "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569",
+   "source": "Entrackr",
+   "date": "2026-12-24T07:37:23+00:00",
+   "summary": "The success of a celebrity-backed D2C brand often rests on how well it converts visibility into actual sales. While a familiar face can bring attention and help a brand reach a wider audience, sustaining growth ultimately depends on…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/palmonas-2026-12-24-11-53-34.png",
+   "topics": [
+    "Results"
+   ]
+  },
   {
    "id": "15c34c5d283e",
    "title": "Shoffr faces co-founder dispute amid cab service suspension",
@@ -542,198 +738,6 @@
    "topics": [
     "IPO & Markets"
    ]
-  },
-  {
-   "id": "111a296b97bd",
-   "title": "Redcliffe Labs revenue grows meagre 12% to Rs 481 Cr in FY26",
-   "link": "https://entrackr.com/fintrackr/redcliffe-labs-revenue-grows-meagre-12-to-rs-481-cr-in-fy26-12938576",
-   "source": "Entrackr",
-   "date": "2026-12-23T04:18:31+00:00",
-   "summary": "India's diagnostics market has traditionally been fragmented, with a large number of people still relying on neighbourhood pathology labs for their tests. However, with the market estimated to be worth over Rs 1 lakh crore, organised…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/redclif-2026-12-22-15-42-54.png",
-   "topics": [
-    "Results"
-   ]
-  },
-  {
-   "id": "258e9e557a0d",
-   "title": "Deeptech’s Gravity Check, Traya Nets ₹500 Cr & More",
-   "link": "https://inc42.com/buzz/deeptechs-gravity-check-traya-nets-%e2%82%b9500-cr-more/",
-   "source": "Inc42",
-   "date": "2026-12-23T02:30:45+00:00",
-   "summary": "Indian Deeptech’s Moment Of Truth After a breakout funding year, 2027 will likely see Indian deeptech ventures move out of…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-72.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "b09ea9cab67b",
-   "title": "Acko files IPO draft papers; Why women must be active agents of development",
-   "link": "https://yourstory.com/2026/12/acko-files-ipo-draft-papers-women-must-be-active-agents-of-development",
-   "source": "YourStory",
-   "date": "2026-12-23T02:00:00+00:00",
-   "summary": "Acko Technology & Services, the parent company of digital insurer Acko, has filed its DRHP with SEBI for an IPO comprising a fresh issue of up to Rs 1,250 crore and an offer for sale OFS of up to 1.9 crore equity shares.",
-   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture1-1797946924282.png",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "a516f2407010",
-   "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
-   "link": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
-   "source": "Inc42",
-   "date": "2026-12-23T00:30:28+00:00",
-   "summary": "Ice cream business HOCCO has secured ₹460 Cr ($49.5 Mn) from global investment giant Sofina to expand its manufacturing capacity…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Hocco-Feature.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "e93641886e51",
-   "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-   "link": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina",
-   "source": "YourStory",
-   "date": "2026-12-23T00:30:00+00:00",
-   "summary": "Hocco will use the capital to expand its presence across the country and augment its manufacturing capacity, distribution, and cold chain infrastructure.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Hocco-FINAL-1797943886491.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "54ef8e966773",
-   "title": "Astrotalk brings ‘kundali’ screening into employee recruitment",
-   "link": "https://entrackr.com/news/astrotalk-brings-kundali-screening-into-employee-recruitment-12937794",
-   "source": "Entrackr",
-   "date": "2026-12-22T16:04:57+00:00",
-   "summary": "Astrology platform Astrotalk has introduced a recruitment initiative called ‘Kundali Se Naukri’, under which candidates are required to submit their date, time and place of birth as part of the application process. According to the…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/astrotalk-kundali-hiring-2026-12-23-14-03-23.png",
-   "topics": []
-  },
-  {
-   "id": "f8d338bf7e5c",
-   "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
-   "link": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
-   "source": "Inc42",
-   "date": "2026-12-22T14:50:53+00:00",
-   "summary": "India’s deeptech ecosystem is entering a critical phase, with startups across space, semiconductors, defence and robotics moving from technology development…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Deeptech-Outlook-2027-ftr0.jpg",
-   "topics": [
-    "Results",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "aff2f2dd850f",
-   "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
-   "link": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
-   "source": "Inc42",
-   "date": "2026-12-22T14:33:07+00:00",
-   "summary": "The Securities and Exchange Board of India (SEBI) has reduced the minimum application size for bidding of SME IPOs to…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/SEBI-task-force-featured.png",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "5d0810fe3e38",
-   "title": "Centre Summons Meta Officials Over Content Takedown",
-   "link": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/",
-   "source": "Inc42",
-   "date": "2026-12-22T12:41:34+00:00",
-   "summary": "Meta is once again in hot water with the Centre. Now, MeitY has summoned the tech giant’s executives over takedowns…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/meta-CSAM-featured-1.png",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "95c44adef1fc",
-   "title": "Aavishkaar Capital leads Rs 20 Cr in specialty chemicals startup Atomgrid",
-   "link": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144",
-   "source": "Entrackr",
-   "date": "2026-12-22T12:17:27+00:00",
-   "summary": "Aavishkaar Capital has committed Rs 20 crore (approximately $2.1 million) to Indian specialty chemicals startup Truuchem Technologies, operating under the brand Atomgrid, through its Global Supply Chain Support Fund (GSCSF). The investment…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/atomgrid-2026-12-22-17-46-57.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "28c20ec5bbfa",
-   "title": "Zerodha makes investment banking debut with Acko IPO",
-   "link": "https://yourstory.com/2026/12/zerodha-makes-investment-banking-debut-with-acko-ipo",
-   "source": "YourStory",
-   "date": "2026-12-22T12:12:20+00:00",
-   "summary": "Zerodha Corporate Advisors is among the book-running lead managers for Acko’s proposed IPO, which includes a fresh issue of up to Rs 1,250 crore.",
-   "image": "https://images.yourstory.com/cs/2/f49f80307d7911eaa66f3b309d9a28f5/Imageolpd-1669097051415.jpg",
-   "topics": [
-    "Funding",
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "50393a901a99",
-   "title": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
-   "link": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
-   "source": "Inc42",
-   "date": "2026-12-22T11:31:29+00:00",
-   "summary": "Acko’s dispute with insurance broking startup Coverfox has escalated, with the latter demanding ₹8.24 Cr in alleged unpaid renewal commissions…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-acko-1.png",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "8156e1c83547",
-   "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
-   "link": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
-   "source": "Inc42",
-   "date": "2026-12-22T11:27:01+00:00",
-   "summary": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/metafin-funding-featured-760x570-1.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "259da078189d",
-   "title": "MeitY summons Meta officials over content takedowns on Facebook, Instagram",
-   "link": "https://yourstory.com/2026/12/meity-summons-meta-over-facebook-instagram-post-takedowns",
-   "source": "YourStory",
-   "date": "2026-12-22T11:26:09+00:00",
-   "summary": "MeitY summons Meta officials over post takedowns on Facebook and Instagram, seeking an explanation for the restrictions.",
-   "image": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/UntitledDesign63-1797938433216.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "a7cd6a13346c",
-   "title": "BlueGreen Ventures Makes Maiden Investment In IPO-Bound Battery Smart",
-   "link": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/",
-   "source": "Inc42",
-   "date": "2026-12-22T10:54:15+00:00",
-   "summary": "Venture capital firm BlueGreen Ventures has backed IPO-bound Battery Smart in the first investment from its maiden fund, BGV Fund…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-Smart-Interview-ftr.jpg",
-   "topics": [
-    "Funding",
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "ef0092f09ada",
-   "title": "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices",
-   "link": "https://inc42.com/buzz/cert-in-flags-high-severity-vulnerabilities-across-apple-devices/",
-   "source": "Inc42",
-   "date": "2026-12-22T10:45:42+00:00",
-   "summary": "India’s cybersecurity watchdog CERT-In has flagged multiple security vulnerabilities across Apple’s ecosystem, warning users of potential exposure to data theft,…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/apple-repair-featured.png",
-   "topics": []
   }
  ]
 }
