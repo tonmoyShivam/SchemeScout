@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:05:27+00:00",
+ "generatedAt": "2026-12-25T13:37:54+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -17,6 +17,55 @@
  "count": 60,
  "stories": [
   {
+   "id": "956105bd107d",
+   "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+   "link": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+   "source": "Inc42",
+   "date": "2026-12-25T10:02:49+00:00",
+   "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ransomware-UPI-featured.png",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "02c64a231c5d",
+   "title": "Straive files draft papers for Rs 3,000-cr IPO",
+   "link": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+   "source": "YourStory",
+   "date": "2026-12-25T09:26:15+00:00",
+   "summary": "The proposed IPO is entirely an Offer for Sale (OFS) by EQT, with no fresh issue component, according to the draft red herring prospectus (DRHP) filed with Sebi.",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/ipo-1787836582822-1790763685442.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "7ee4ea6b0b61",
+   "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+   "link": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+   "source": "YourStory",
+   "date": "2026-12-25T08:55:06+00:00",
+   "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will…",
+   "image": "https://images.yourstory.com/cs/2/f9bdfa20c75811ed9569e5d19beae38b/WhatsAppImage2025-11-17at15-1763372534703.jpeg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "9fdebdc58948",
+   "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+   "link": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+   "source": "YourStory",
+   "date": "2026-12-25T07:50:39+00:00",
+   "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
+   "image": "https://images.yourstory.com/cs/2/6db16ae008d911e9bb473d9d98ed1e05/UntitledDesign64-1798178545645.jpg",
+   "topics": [
+    "IPO & Markets",
+    "Results"
+   ]
+  },
+  {
    "id": "65d708d4c3de",
    "title": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
    "link": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
@@ -26,6 +75,43 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/25/pilgrim-2026-12-25-12-21-06.png",
    "topics": [
     "Results"
+   ]
+  },
+  {
+   "id": "8166b6f33f0e",
+   "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+   "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+   "source": "Inc42",
+   "date": "2026-12-25T06:42:34+00:00",
+   "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zomato-eternal-ft-1.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "1c4997a83cb3",
+   "title": "What’s Cooking For Indian Food Delivery In 2027?",
+   "link": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
+   "source": "Inc42",
+   "date": "2026-12-25T06:32:01+00:00",
+   "summary": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Food-DeliveryOutlook_Ftr.jpg",
+   "topics": [
+    "Results"
+   ]
+  },
+  {
+   "id": "15f35883eaee",
+   "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+   "link": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+   "source": "Inc42",
+   "date": "2026-12-25T06:28:57+00:00",
+   "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AI-Report-India-AI-Pledges-ftr-updated.jpg",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
    ]
   },
   {
@@ -651,91 +737,6 @@
    "topics": [
     "Results",
     "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "7a50180b97ca",
-   "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
-   "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
-   "source": "Inc42",
-   "date": "2026-12-23T12:54:13+00:00",
-   "summary": "Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/04/Bounce-Infinty-ftr.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "ee7b9fb5c1a0",
-   "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
-   "link": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
-   "source": "Inc42",
-   "date": "2026-12-23T12:41:41+00:00",
-   "summary": "Indian AI startup funding touched a new-high in the first nine months of 2026, as the ecosystem is on its…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AI-Funding-ftr.jpg",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "687781e4ed8e",
-   "title": "Swara Baby Products reports 35% rise in Q2 net profit in FY27",
-   "link": "https://yourstory.com/2026/12/swara-baby-products-reports-35-rise-in-q2-net-profit-in-fy27",
-   "source": "YourStory",
-   "date": "2026-12-23T12:36:47+00:00",
-   "summary": "Revenue rose 46% in the second quarter driven by strong demand across product lines.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/lead-image-1681132602669.png",
-   "topics": [
-    "Results"
-   ]
-  },
-  {
-   "id": "d8bfe3d09bcb",
-   "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
-   "link": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
-   "source": "Entrackr",
-   "date": "2026-12-23T12:33:24+00:00",
-   "summary": "Electric two-wheeler startup Bounce has raised $27 million (around Rs 240 crore) in an equity funding round led by Belgium-based investment firm Sofina, with participation from Eicher Motors, Razor Capital and existing investors Accel and…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/bounce-2026-12-23-22-03-50.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "b3848b159884",
-   "title": "Time Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI",
-   "link": "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/",
-   "source": "Inc42",
-   "date": "2026-12-23T12:29:22+00:00",
-   "summary": "Indian users spent nearly seven times as much time on ChatGPT Voice in 2026 compared with 2025, according to OpenAI’s…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/04-Voice.png",
-   "topics": []
-  },
-  {
-   "id": "86a89802e9f6",
-   "title": "Startup news and updates: Daily roundup (December 23, 2026)",
-   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-23-2026",
-   "source": "YourStory",
-   "date": "2026-12-23T12:20:05+00:00",
-   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Wednesday, December 23, 2026.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "bc59699d1c0b",
-   "title": "Fewer focused bets, bigger cheques: How India's angel investing changed in 2026",
-   "link": "https://yourstory.com/2026/12/indias-angel-investing-changed-2026",
-   "source": "YourStory",
-   "date": "2026-12-23T12:08:53+00:00",
-   "summary": "LVX Co-founder and CEO Shanti Mohan examines how angel investors became more selective in 2026, with bigger cheques and a growing appetite for deeptech.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/LVXOped1600x900-1798022548661.jpg",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech",
-    "People"
    ]
   }
  ]
