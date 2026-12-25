@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:48:42+00:00",
+ "generatedAt": "2026-12-25T05:53:17+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,66 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "ea6d0fecd0b9",
+   "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+   "link": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+   "source": "YourStory",
+   "date": "2026-12-25T05:25:22+00:00",
+   "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
+   "image": "https://images.yourstory.com/cs/2/f02aced0d86311e98e0865c1f0fe59a2/retail-1591088169244.png",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "b57e11b69450",
+   "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+   "link": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
+   "source": "Inc42",
+   "date": "2026-12-25T02:30:52+00:00",
+   "summary": "The Chore Economy In 2027 The year 2026 proved urban India’s penchant for instant home services. Yet steep discounts and…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-74.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "24a1fb746be6",
+   "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+   "link": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
+   "source": "Inc42",
+   "date": "2026-12-25T02:07:17+00:00",
+   "summary": "The Economic Offences Wing (EoW) of the Delhi Police has reportedly arrested FashionAndYou (now defunct) cofounder and former NDTV Commerce…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/rahul-narvekar-scam-featured.png",
+   "topics": []
+  },
+  {
+   "id": "e21312872054",
+   "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+   "link": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
+   "source": "YourStory",
+   "date": "2026-12-25T01:40:00+00:00",
+   "summary": "India’s next phase of export growth must go beyond manufacturing and sourcing to building globally recognised consumer brands. Ecommerce, policy support and stronger industry collaboration can help Indian businesses make that transition.",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/shutterstock152811638-1798116185982.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "a1a98b4ad512",
+   "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+   "link": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+   "source": "Inc42",
+   "date": "2026-12-25T01:17:38+00:00",
+   "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-35-1.jpg",
+   "topics": [
+    "AI & Deep Tech",
+    "People"
+   ]
+  },
   {
    "id": "6e5d216c4b12",
    "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
@@ -676,65 +736,6 @@
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-7-1.jpg",
    "topics": [
     "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "979b27145bae",
-   "title": "Ather Has Left Ola Behind, But Is It Out Of The Woods?",
-   "link": "https://inc42.com/features/ather-has-left-ola-behind-but-is-it-out-of-the-woods/",
-   "source": "Inc42",
-   "date": "2026-12-23T11:00:14+00:00",
-   "summary": "Ola Electric set the pace of India’s electric two-wheeler market in its early growth phase, backed by aggressive pricing, rapid…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ather-Vs-Ola-Year-In-Review-2026-ftr0.jpg",
-   "topics": []
-  },
-  {
-   "id": "eeae94e2e49f",
-   "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
-   "link": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
-   "source": "YourStory",
-   "date": "2026-12-23T10:42:52+00:00",
-   "summary": "The average funding round size rose 62% to $7.3 million from $4.5 million. The ten largest transactions accounted for $3.4 billion, or about 29% of the total.",
-   "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Image03w0-1640781482458.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "abd89dd8fd72",
-   "title": "Stable Money reports Rs 2,439 Cr gross revenue in FY26; losses jumps 2.4X",
-   "link": "https://entrackr.com/fintrackr/stable-money-reports-rs-2439-cr-gross-revenue-in-fy26-losses-jumps-24x-12939799",
-   "source": "Entrackr",
-   "date": "2026-12-23T10:01:52+00:00",
-   "summary": "Stable Money, a wealthtech platform focused on fixed-return investment products such as fixed deposits and bonds, reported a more than 23-fold jump in its gross revenue in FY26 to nearly Rs 2,500 crore. The growth came amid a strong…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/22/stable-money-2026-12-22-16-34-38.png",
-   "topics": [
-    "Funding",
-    "Results"
-   ]
-  },
-  {
-   "id": "a46f44fa8a75",
-   "title": "Travelstack Shares Fall Over 6% Intraday After First Earnings Call",
-   "link": "https://inc42.com/buzz/travelstack-shares-fall-over-6-intraday-after-first-earnings-call/",
-   "source": "Inc42",
-   "date": "2026-12-23T08:19:30+00:00",
-   "summary": "Shares of recently listed Travelstack Tech, the parent of FabHotels, fell 6.18% to an intraday low of ₹150.30 on the…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Travelstack_Markets-soc-1-1.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "3e4335840508",
-   "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
-   "link": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
-   "source": "Entrackr",
-   "date": "2026-12-23T07:54:50+00:00",
-   "summary": "Lifestyle and fashion accessories brand Zouk has raised Rs 75 crore in its Series C funding round led by Tata Capital. The latest fundraise comes within six months of its pre-Series C round, in which the company secured Rs 60 crore from…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/23/zouk-2026-12-23-13-23-01.png",
-   "topics": [
-    "Funding"
    ]
   }
  ]
