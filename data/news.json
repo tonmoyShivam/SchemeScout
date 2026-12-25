@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:37:54+00:00",
+ "generatedAt": "2026-12-25T22:48:37+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,28 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "71e9c69327eb",
+   "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+   "link": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
+   "source": "Inc42",
+   "date": "2026-12-25T14:45:51+00:00",
+   "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Mainrose-profiling-ftr.jpg",
+   "topics": []
+  },
+  {
+   "id": "6f11b6b4ee36",
+   "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+   "link": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+   "source": "Inc42",
+   "date": "2026-12-25T13:23:53+00:00",
+   "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-in-2026-YIR-ftr0-1.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
   {
    "id": "956105bd107d",
    "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
@@ -712,32 +734,6 @@
    "summary": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ecommerce-outlook-2027_-ftr0.jpg",
    "topics": []
-  },
-  {
-   "id": "7a3d2fbfc749",
-   "title": "Evenflow Brands targets 125% growth, plans IPO by 2029",
-   "link": "https://yourstory.com/2026/12/evenflow-brands-targets-125-growth-plans-ipo-by-2029",
-   "source": "YourStory",
-   "date": "2026-12-23T14:13:27+00:00",
-   "summary": "Evenflow Brands is targeting 125% growth while staying cash-flow positive, expanding employee ownership and exploring acquisitions ahead of a potential 2029 IPO.",
-   "image": "https://images.yourstory.com/cs/2/b87effd06a6611e9ad333f8a4777438f/evenflow-1651731665225.png",
-   "topics": [
-    "IPO & Markets",
-    "M&A"
-   ]
-  },
-  {
-   "id": "ef37082e759f",
-   "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
-   "link": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
-   "source": "YourStory",
-   "date": "2026-12-23T13:16:17+00:00",
-   "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business.",
-   "image": "https://images.yourstory.com/cs/286/d99b1110116911ed9e63f54395117598/USETHISSSCopyofNewPPTTemplates--ishan12-1781530335506.png",
-   "topics": [
-    "Results",
-    "AI & Deep Tech"
-   ]
   }
  ]
 }
