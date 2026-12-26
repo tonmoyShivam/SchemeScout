@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:45:34+00:00",
+ "generatedAt": "2026-12-26T12:54:34+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,101 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "ce6d7cd3be6b",
+   "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+   "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+   "source": "Inc42",
+   "date": "2026-12-26T12:11:59+00:00",
+   "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Listed-Tracker_Ftr_Social_Dec26_Ftr.jpg",
+   "topics": [
+    "Results"
+   ]
+  },
+  {
+   "id": "fb067e730b9c",
+   "title": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+   "link": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/",
+   "source": "Inc42",
+   "date": "2026-12-26T11:30:56+00:00",
+   "summary": "When Inc42’s D2CX Converge arrived in Lucknow on December 9, in partnership with Shadowfax, the conversations reflected a city where…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/D2CX-Converge-Lucknow_Ftr.jpg",
+   "topics": []
+  },
+  {
+   "id": "cb56fe8891a2",
+   "title": "2026: The Year Travel Tech Went Off The Beaten Track",
+   "link": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
+   "source": "Inc42",
+   "date": "2026-12-26T09:24:06+00:00",
+   "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Traveltech-YIR-ftr0.jpg",
+   "topics": []
+  },
+  {
+   "id": "6d59b16f7df6",
+   "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+   "link": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+   "source": "Inc42",
+   "date": "2026-12-26T09:19:02+00:00",
+   "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/09/CRED-FTR-1.jpg",
+   "topics": [
+    "M&A",
+    "Policy"
+   ]
+  },
+  {
+   "id": "16a662f54e6c",
+   "title": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
+   "link": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+   "source": "Entrackr",
+   "date": "2026-12-26T09:09:45+00:00",
+   "summary": "Bengaluru-based fintech startup Tradomate has raised $2.5 million in a seed funding round led by Roots Ventures, with participation from Antler, Aashish Sommaiyaa, Akshaye Widhani, CEO of Yash Raj Films, Susmit Patodia, Nikhil Shettar and…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/26/tradomate-2026-12-26-14-12-41.png",
+   "topics": [
+    "Funding",
+    "People"
+   ]
+  },
+  {
+   "id": "090f2658486d",
+   "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+   "link": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+   "source": "Inc42",
+   "date": "2026-12-26T08:40:37+00:00",
+   "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/MapmyIndia-Q2-ftr-1.png",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "b24b20dd1059",
+   "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+   "link": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+   "source": "Inc42",
+   "date": "2026-12-26T08:14:39+00:00",
+   "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/skyroot-vikram-1-featured-.png",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "f232d7cd337c",
+   "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+   "link": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+   "source": "Inc42",
+   "date": "2026-12-26T08:09:38+00:00",
+   "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AI-Investments-story-ftr.jpg",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
   {
    "id": "aa5915f3ec0b",
    "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
@@ -641,104 +736,6 @@
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Scripbox-feature-1.png",
    "topics": [
     "IPO & Markets"
-   ]
-  },
-  {
-   "id": "6ed6803ccaae",
-   "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
-   "link": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
-   "source": "Inc42",
-   "date": "2026-12-24T06:02:22+00:00",
-   "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/ai-fraud-featured.png",
-   "topics": []
-  },
-  {
-   "id": "7086142ad3e0",
-   "title": "India’s EV companies are exploring revenue streams beyond vehicle sales",
-   "link": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
-   "source": "YourStory",
-   "date": "2026-12-24T05:46:39+00:00",
-   "summary": "From software subscriptions and battery financing to charging and maintenance, EV makers are trying various ways to monetise their growing customer base. As the market expands and competition intensifies, can companies make money from the…",
-   "image": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/EVAltEarnings1600x900-1798088623374.jpg",
-   "topics": [
-    "Results"
-   ]
-  },
-  {
-   "id": "75325de1514d",
-   "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
-   "link": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/",
-   "source": "Inc42",
-   "date": "2026-12-24T05:21:55+00:00",
-   "summary": "Update | December 24, Shares of MobiKwik ended the day 6.13% lower at ₹208.35, while Paytm’s stock fell by 3.66%…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/UPI-ftr.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "89fd73f848f9",
-   "title": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
-   "link": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753",
-   "source": "Entrackr",
-   "date": "2026-12-24T04:45:10+00:00",
-   "summary": "Building a large-scale artificial intelligence business requires substantial upfront investment in computing infrastructure, research and talent, often well before revenues catch up. For Indian AI startups such as Sarvam AI, developing…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/sarvam-2026-12-24-10-39-36.png",
-   "topics": [
-    "Funding",
-    "Results",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "5ea0502327bb",
-   "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
-   "link": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
-   "source": "YourStory",
-   "date": "2026-12-24T04:31:48+00:00",
-   "summary": "The round was led by Mirae Asset Venture Investments (India) and Jungle Ventures, with participation from Aar EM Ventures and Inflexor Ventures.",
-   "image": "https://images.yourstory.com/cs/wordpress/2018/03/yourstory-shopatplaces-funding.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "8b0420f15091",
-   "title": "How a YC-backed founder built a Flightradar24 for Indian trains in a day",
-   "link": "https://yourstory.com/2026/12/yc-backed-founder-built-flightradar24-trains",
-   "source": "YourStory",
-   "date": "2026-12-24T03:30:14+00:00",
-   "summary": "TrainRadar is a Flightradar24-inspired platform for Indian trains. YC-backed founder Sarthak Aggarwal built it in a day using AI.",
-   "image": "https://images.yourstory.com/cs/2/37e5ca70873c11f1b05fb9c57f27e957/TrainRadar1600x9001-1798082588437.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "008710c8dc37",
-   "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
-   "link": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
-   "source": "YourStory",
-   "date": "2026-12-24T03:00:00+00:00",
-   "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business; Bounce, which primarily caters to delivery…",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/NewPPTTemplates-2026Dec16-1798038239621.png",
-   "topics": [
-    "Results",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "84efa692bedf",
-   "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
-   "link": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/",
-   "source": "Inc42",
-   "date": "2026-12-24T02:30:15+00:00",
-   "summary": "The Lopsided 2026 E2W Race No longer playing catch up with rival Ola Electric, Ather raced ahead in 2026. Powered…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-73.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
    ]
   }
  ]
