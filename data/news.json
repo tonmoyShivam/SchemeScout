@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:48:37+00:00",
+ "generatedAt": "2026-12-26T05:45:34+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,44 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "aa5915f3ec0b",
+   "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+   "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+   "source": "Entrackr",
+   "date": "2026-12-26T05:02:16+00:00",
+   "summary": "This week, 19 Indian startups raised a total of $197.6 million across 6 growth-stage, 12 early-stage and 1 undisclosed funding round. The ecosystem also witnessed 5 key appointments, 4 fund launches and one shutdown. In comparison, 28…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/25/feature-image-2026-12-25-20-54-21.png",
+   "topics": [
+    "Funding",
+    "M&A",
+    "People"
+   ]
+  },
+  {
+   "id": "b147bc987d2b",
+   "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+   "link": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "source": "Inc42",
+   "date": "2026-12-26T03:30:11+00:00",
+   "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IMG_8278.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "362ee8c2f955",
+   "title": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
+   "link": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
+   "source": "YourStory",
+   "date": "2026-12-26T03:05:00+00:00",
+   "summary": "In this 2026 Roundtable of Startups & VCs, Co-founders from Mygate, Tracxn, Hitwicket and Basil questioned all four Prime partners, Sanjay Swamy, Amit Somani, Shripati Acharya and Brij Bhushan about all things investments and company…",
+   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/2026-12-18RoundTableThumbnail16x9YouTube-1798095621710.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
   {
    "id": "71e9c69327eb",
    "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
@@ -702,38 +740,6 @@
     "Funding",
     "AI & Deep Tech"
    ]
-  },
-  {
-   "id": "bf38f2700a46",
-   "title": "Govt Defers UPI MDR Rollout, No Clarity On Fresh Timeline",
-   "link": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/",
-   "source": "Inc42",
-   "date": "2026-12-23T20:45:46+00:00",
-   "summary": "After much back and forth, the Centre has officially postponed the implementation of the proposed merchant discount rate (MDR) on…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-34.jpg",
-   "topics": []
-  },
-  {
-   "id": "0ca129f4d3db",
-   "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
-   "link": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
-   "source": "Inc42",
-   "date": "2026-12-23T17:00:15+00:00",
-   "summary": "Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-33.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "66fd974f598d",
-   "title": "Why Less Could Be More For Indian Ecommerce In 2027",
-   "link": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/",
-   "source": "Inc42",
-   "date": "2026-12-23T16:08:24+00:00",
-   "summary": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ecommerce-outlook-2027_-ftr0.jpg",
-   "topics": []
   }
  ]
 }
