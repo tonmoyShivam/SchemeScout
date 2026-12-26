@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:54:34+00:00",
+ "generatedAt": "2026-12-26T21:44:47+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,43 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "781ae047c347",
+   "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+   "link": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+   "source": "Inc42",
+   "date": "2026-12-26T17:48:00+00:00",
+   "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Enterprise-AI-Growth-Ftr.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "4e96e303cda5",
+   "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+   "link": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
+   "source": "Inc42",
+   "date": "2026-12-26T17:35:19+00:00",
+   "summary": "Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Tech-Stocks_Dec-26-ftr0.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "9cb50ceb8fd7",
+   "title": "Startup Profitability: Who Turned The Corner In 2026?",
+   "link": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+   "source": "Inc42",
+   "date": "2026-12-26T15:42:44+00:00",
+   "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/biggest-profitability-turnarounds-of-2026_Ftr.jpg",
+   "topics": [
+    "Funding",
+    "Results"
+   ]
+  },
   {
    "id": "ce6d7cd3be6b",
    "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
@@ -699,43 +736,6 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/fivelasercut-2026-12-24-11-13-55.png",
    "topics": [
     "Funding"
-   ]
-  },
-  {
-   "id": "dd9023d3cb8d",
-   "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
-   "link": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
-   "source": "Inc42",
-   "date": "2026-12-24T06:15:24+00:00",
-   "summary": "Update | December 24, 2026, 11:00 IST Unacademy cofounders Sumit Jain and Roman Saini have launched Longshot Capital, a venture…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/ftr-28-1.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "9e5660d7ae1e",
-   "title": "Unacademy’s Roman Saini, Sumit Jain launch AI fund Longshot Capital; Gaurav Munjal joins as advisor",
-   "link": "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051",
-   "source": "Entrackr",
-   "date": "2026-12-24T06:10:45+00:00",
-   "summary": "Unacademy co-founder Roman Saini and former Unacademy Test Prep business CEO Sumit Jain have joined hands to launch Longshot Capital, a venture fund focused on artificial intelligence (AI) and deeptech startups. Announcing the development…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/01-2026-12-24-11-34-42.png",
-   "topics": [
-    "AI & Deep Tech",
-    "People"
-   ]
-  },
-  {
-   "id": "2cb080b25afe",
-   "title": "Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
-   "link": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/",
-   "source": "Inc42",
-   "date": "2026-12-24T06:03:19+00:00",
-   "summary": "Accel-backed wealthtech startup Scripbox has filed its DRHP through the confidential route, taking another step towards a public listing. Scripbox…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Scripbox-feature-1.png",
-   "topics": [
-    "IPO & Markets"
    ]
   }
  ]
