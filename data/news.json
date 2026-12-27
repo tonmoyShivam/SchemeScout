@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:06:02+00:00",
+ "generatedAt": "2026-12-27T22:11:16+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,30 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "d33bea50fcf2",
+   "title": "Indian Startup IPO Tracker 2026",
+   "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "source": "Inc42",
+   "date": "2026-12-27T15:41:54+00:00",
+   "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/01/FTR-2-100.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "9e2e31d5dae8",
+   "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+   "link": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+   "source": "Inc42",
+   "date": "2026-12-27T12:30:35+00:00",
+   "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-Outlook-2027-ftr0.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
   {
    "id": "b17efb562508",
    "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
@@ -705,30 +729,6 @@
    "date": "2026-12-24T08:48:44+00:00",
    "summary": "India’s data centre capacity has increased nearly five-fold from 375 MW in 2020 to around 1,800 MW currently, as the…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/data-centre.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "ae1dbf86bea9",
-   "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
-   "link": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
-   "source": "Entrackr",
-   "date": "2026-12-24T08:28:38+00:00",
-   "summary": "Fragrance-first body care brand Mainrōse has raised Rs 15 crore in a seed funding round led by Unilever Ventures. The fresh capital will be used to develop new products, strengthen product innovation, expand the team and explore new…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/mainrose-2026-12-24-13-57-17.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "4b19f83d3e33",
-   "title": "Startup news and updates: daily roundup (December 24, 2026)",
-   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026",
-   "source": "YourStory",
-   "date": "2026-12-24T08:12:55+00:00",
-   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 24, 2026.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
    "topics": [
     "Funding"
    ]
