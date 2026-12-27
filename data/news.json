@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:37:22+00:00",
+ "generatedAt": "2026-12-27T13:06:02+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,30 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "b17efb562508",
+   "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
+   "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
+   "source": "YourStory",
+   "date": "2026-12-27T10:23:16+00:00",
+   "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
+   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Weekly-funding-1741961216560.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "98b94edc4f0d",
+   "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+   "link": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+   "source": "Inc42",
+   "date": "2026-12-27T09:30:30+00:00",
+   "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/video-data-analytics-ftr-updated.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
   {
    "id": "b8e39b4e9506",
    "title": "Ola’s Financial Troubles Are Coming Full Circle",
@@ -707,31 +731,6 @@
    "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
    "topics": [
     "Funding"
-   ]
-  },
-  {
-   "id": "2016fb7c30b7",
-   "title": "Swara Baby Products crosses Rs 400 Cr revenue in Q2 FY27, profit rises 35%",
-   "link": "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628",
-   "source": "Entrackr",
-   "date": "2026-12-24T07:55:37+00:00",
-   "summary": "Swara Baby Products, a hygiene contract manufacturer, reported a 46% year-on-year (YoY) increase in revenue, crossing Rs 400 crore in the second quarter of FY27. At the same time, its profit after tax (PAT) grew 35% during the quarter. The…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/swara-2026-12-24-12-33-22.png",
-   "topics": [
-    "Policy",
-    "Results"
-   ]
-  },
-  {
-   "id": "a40de3715231",
-   "title": "Palmonas clocks 6X revenue growth to Rs 231 Cr in FY26, ad cost balloons 7X",
-   "link": "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569",
-   "source": "Entrackr",
-   "date": "2026-12-24T07:37:23+00:00",
-   "summary": "The success of a celebrity-backed D2C brand often rests on how well it converts visibility into actual sales. While a familiar face can bring attention and help a brand reach a wider audience, sustaining growth ultimately depends on…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/palmonas-2026-12-24-11-53-34.png",
-   "topics": [
-    "Results"
    ]
   }
  ]
