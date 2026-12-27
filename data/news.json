@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:44:47+00:00",
+ "generatedAt": "2026-12-27T05:37:22+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,26 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "b8e39b4e9506",
+   "title": "Ola’s Financial Troubles Are Coming Full Circle",
+   "link": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+   "source": "Inc42",
+   "date": "2026-12-27T01:30:35+00:00",
+   "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ola-Crisis-Outline-ftr.jpg",
+   "topics": []
+  },
+  {
+   "id": "25f0e9f3e1cd",
+   "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+   "link": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+   "source": "Inc42",
+   "date": "2026-12-27T00:47:07+00:00",
+   "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-36-1.jpg",
+   "topics": []
+  },
   {
    "id": "781ae047c347",
    "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
@@ -712,30 +732,6 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/palmonas-2026-12-24-11-53-34.png",
    "topics": [
     "Results"
-   ]
-  },
-  {
-   "id": "15c34c5d283e",
-   "title": "Shoffr faces co-founder dispute amid cab service suspension",
-   "link": "https://yourstory.com/2026/12/shoffr-faces-co-founder-dispute-amid-cab-service-suspension",
-   "source": "YourStory",
-   "date": "2026-12-24T06:40:13+00:00",
-   "summary": "NCLT has directed Shoffr’s respondents to maintain the existing shareholding pattern in a case filed by co-founder Pranath Sisodiya, with arguments scheduled for January 2027.",
-   "image": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/ShoffrSUVwithPendingLegalNotice-1798092143163.png",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "b6e82a91c7d8",
-   "title": "Five Lasercut raises Rs 20 Cr led by Negen Capital",
-   "link": "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070",
-   "source": "Entrackr",
-   "date": "2026-12-24T06:15:30+00:00",
-   "summary": "Five Lasercut Metal Technology, a precision engineering and manufacturing company, has raised Rs 20 crore in a funding round led by Negen Undiscovered Value Fund, managed by Negen Capital. The round comprises Rs 15 crore from Negen…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/24/fivelasercut-2026-12-24-11-13-55.png",
-   "topics": [
-    "Funding"
    ]
   }
  ]
