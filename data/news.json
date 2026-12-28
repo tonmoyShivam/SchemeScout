@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:14:59+00:00",
+ "generatedAt": "2026-12-28T07:16:37+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,28 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "3f4e1b539522",
+   "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+   "link": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+   "source": "Inc42",
+   "date": "2026-12-28T06:02:48+00:00",
+   "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ashwini-Vaishnaw-Web-1.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "4a92055775de",
+   "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+   "link": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+   "source": "Inc42",
+   "date": "2026-12-28T05:40:35+00:00",
+   "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/05/India-cyberattack-featured.png",
+   "topics": []
+  },
   {
    "id": "2b0f33fae780",
    "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
@@ -707,28 +729,6 @@
    "topics": [
     "Policy"
    ]
-  },
-  {
-   "id": "7692195a3a97",
-   "title": "Government begins consultations on online safety for citizens: IT Minister",
-   "link": "https://yourstory.com/2026/12/government-begins-consultations-online-safety-citizens-it-minister",
-   "source": "YourStory",
-   "date": "2026-12-24T12:49:59+00:00",
-   "summary": "The minister listed five groups affected by online harms: children, women, senior citizens, the young generation, and startups and entrepreneurs.",
-   "image": "https://images.yourstory.com/cs/2/a0bad530ce5d11e9a3fb4360e4b9139b/Imageqi4f-1698036284599.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "13b96b86504b",
-   "title": "Gabit Enters Fitness Band Segment With Subscription-Free Tracker",
-   "link": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
-   "source": "Inc42",
-   "date": "2026-12-24T12:02:07+00:00",
-   "summary": "Wearable healthtech startup Gabit has entered the fitness band segment with a screenless tracker, expanding beyond its smart ring business…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Gabit-fitness-band-Ftr.jpg",
-   "topics": []
   }
  ]
 }
