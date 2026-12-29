@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T01:48:59+00:00",
+ "generatedAt": "2026-12-29T07:53:06+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,161 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "b1008a28a7cd",
+   "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+   "link": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+   "source": "Inc42",
+   "date": "2026-12-29T07:18:35+00:00",
+   "summary": "Noida-based logistics SaaS startup FarEye has filed its DRHP for an IPO comprising only an offer for sale (OFS) of…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2023/03/fareye-FY22-featured-.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "efe4c558bd50",
+   "title": "Govt blocks 674 fraud digital lending apps",
+   "link": "https://yourstory.com/2026/12/govt-blocks-674-fraud-digital-lending-apps",
+   "source": "YourStory",
+   "date": "2026-12-29T07:12:34+00:00",
+   "summary": "Measures to prohibit illegal lending and protecting borrowers Loan apps offered on the Google Play Store are required to be included in the RBI's list of Digital Lending Applications (DLAs) The government has blocked 674 fraudulent digital…",
+   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Lending-app-1798525939374.png",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "05ac9c647981",
+   "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
+   "link": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+   "source": "Inc42",
+   "date": "2026-12-29T06:54:14+00:00",
+   "summary": "Larsen & Toubro (L&T) plans to establish a gigawatt-scale AI computing facility in India through its NVIDIA-backed subsidiary LTN Compute,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/02/LT-AI-ft.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "3acbd1b91639",
+   "title": "FarEye files DRHP for OFS-only IPO; Microsoft, Elevation and DHL among sellers",
+   "link": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467",
+   "source": "Entrackr",
+   "date": "2026-12-29T06:48:38+00:00",
+   "summary": "Noida-based delivery management software provider FarEye Technologies has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). The proposed issue is…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/29/fareye-2026-12-29-12-06-18.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "8537e0effb04",
+   "title": "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27",
+   "link": "https://yourstory.com/2026/12/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27",
+   "source": "YourStory",
+   "date": "2026-12-29T06:37:34+00:00",
+   "summary": "While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast.",
+   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Imagebvlx-1798525920662.jpg",
+   "topics": [
+    "Results"
+   ]
+  },
+  {
+   "id": "a3c5530749cd",
+   "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+   "link": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
+   "source": "Inc42",
+   "date": "2026-12-29T06:30:11+00:00",
+   "summary": "Shares of electric two-wheeler maker Ola Electric rose as much as 8.28% today after the NSE selected it for inclusion…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/Ola-electric-ftr-1.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "71867462f3fe",
+   "title": "Exclusive: MoveInSync to acquire MTAP Technologies, plans public company conversion",
+   "link": "https://entrackr.com/exclusive/exclusive-moveinsync-to-acquire-mtap-technologies-plans-public-company-conversion-12959276",
+   "source": "Entrackr",
+   "date": "2026-12-29T05:58:53+00:00",
+   "summary": "Employee transportation startup MoveInSync is set to acquire 100% of MTAP Technologies through a mix of cash and equity, according to sources aware of the development. The Bengaluru-based firm also plans to take its first concrete step…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/29/moveinsync-2026-12-29-11-24-02.png",
+   "topics": [
+    "M&A"
+   ]
+  },
+  {
+   "id": "5e665f1a1df3",
+   "title": "Jeevansathi Hit By Cyber Incident Amid Spate Of Attacks On Indian Firms",
+   "link": "https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/",
+   "source": "Inc42",
+   "date": "2026-12-29T05:38:47+00:00",
+   "summary": "Naukri parent Info Edge disclosed cybersecurity incidents at its matrimonial platform Jeevansathi and HR tech subsidiary Zwayam Digital, adding to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Cyberattack-ft.png",
+   "topics": []
+  },
+  {
+   "id": "240b8d0790ca",
+   "title": "Perfios Aims Big AI Win With Small Models",
+   "link": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+   "source": "Inc42",
+   "date": "2026-12-29T05:30:30+00:00",
+   "summary": "Indian banking is fast gearing up for an AI-driven future. They are increasingly deploying AI to assess creditworthiness, process loan…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Perfios-AI-Strategy-Feature.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "4269ed84af5c",
+   "title": "Ecommerce’s New Middleman Problem",
+   "link": "https://inc42.com/features/ecommerces-new-middleman-problem/",
+   "source": "Inc42",
+   "date": "2026-12-29T05:30:29+00:00",
+   "summary": "An online shopper who wants a kurta under ₹2,000 can now ask an AI assistant to shortlist options suitable for…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-2-2.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "7ee99a9ce69f",
+   "title": "Livspace posts Rs 1,339 Cr revenue in FY26; targets EBITDA breakeven in Q4 FY27",
+   "link": "https://entrackr.com/news/livspace-posts-rs-1339-cr-revenue-in-fy26-targets-ebitda-breakeven-in-q4-fy27-12959010",
+   "source": "Entrackr",
+   "date": "2026-12-29T04:59:52+00:00",
+   "summary": "Home interiors platform Livspace reported revenue of Rs 1,339 crore in FY26, down 8.3% from Rs 1,460 crore in FY25. However, the company said its revenue from continuing businesses grew 3% year-on-year to Rs 1,339 crore, compared to Rs…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2025/10/13/livspace-2025-10-13-17-52-53.png",
+   "topics": [
+    "Results",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "2aa57b6e1595",
+   "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+   "link": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+   "source": "Inc42",
+   "date": "2026-12-29T02:34:10+00:00",
+   "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-76.png",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "6542017f6320",
+   "title": "How Karan Jain is building Carrum into a profitable fleet management business",
+   "link": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business",
+   "source": "YourStory",
+   "date": "2026-12-29T02:05:00+00:00",
+   "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
+   "image": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/CopyofNewPPTTemplates-2026Dec6-1798099796554.jpg",
+   "topics": [
+    "Results"
+   ]
+  },
   {
    "id": "8403b04b5556",
    "title": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
@@ -568,165 +723,6 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/25/pilgrim-2026-12-25-12-21-06.png",
    "topics": [
     "Results"
-   ]
-  },
-  {
-   "id": "8166b6f33f0e",
-   "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
-   "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
-   "source": "Inc42",
-   "date": "2026-12-25T06:42:34+00:00",
-   "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/zomato-eternal-ft-1.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "1c4997a83cb3",
-   "title": "What’s Cooking For Indian Food Delivery In 2027?",
-   "link": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
-   "source": "Inc42",
-   "date": "2026-12-25T06:32:01+00:00",
-   "summary": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Food-DeliveryOutlook_Ftr.jpg",
-   "topics": [
-    "Results"
-   ]
-  },
-  {
-   "id": "15f35883eaee",
-   "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
-   "link": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-   "source": "Inc42",
-   "date": "2026-12-25T06:28:57+00:00",
-   "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AI-Report-India-AI-Pledges-ftr-updated.jpg",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "08571e0b65cd",
-   "title": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
-   "link": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
-   "source": "Entrackr",
-   "date": "2026-12-25T05:53:45+00:00",
-   "summary": "Kitchenware brand Bergner India recently raised Rs 250 crore ($27 million) in its first institutional funding round (Series A) from A91 Partners through a mix of primary and secondary transactions. The deal values the company at…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/25/bergner-decoding-2026-12-25-12-09-14.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "ea6d0fecd0b9",
-   "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-   "link": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
-   "source": "YourStory",
-   "date": "2026-12-25T05:25:22+00:00",
-   "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
-   "image": "https://images.yourstory.com/cs/2/f02aced0d86311e98e0865c1f0fe59a2/retail-1591088169244.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "b57e11b69450",
-   "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
-   "link": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
-   "source": "Inc42",
-   "date": "2026-12-25T02:30:52+00:00",
-   "summary": "The Chore Economy In 2027 The year 2026 proved urban India’s penchant for instant home services. Yet steep discounts and…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-74.png",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "24a1fb746be6",
-   "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
-   "link": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
-   "source": "Inc42",
-   "date": "2026-12-25T02:07:17+00:00",
-   "summary": "The Economic Offences Wing (EoW) of the Delhi Police has reportedly arrested FashionAndYou (now defunct) cofounder and former NDTV Commerce…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/rahul-narvekar-scam-featured.png",
-   "topics": []
-  },
-  {
-   "id": "e21312872054",
-   "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
-   "link": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
-   "source": "YourStory",
-   "date": "2026-12-25T01:40:00+00:00",
-   "summary": "India’s next phase of export growth must go beyond manufacturing and sourcing to building globally recognised consumer brands. Ecommerce, policy support and stronger industry collaboration can help Indian businesses make that transition.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/shutterstock152811638-1798116185982.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "a1a98b4ad512",
-   "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
-   "link": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
-   "source": "Inc42",
-   "date": "2026-12-25T01:17:38+00:00",
-   "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-35-1.jpg",
-   "topics": [
-    "AI & Deep Tech",
-    "People"
-   ]
-  },
-  {
-   "id": "6e5d216c4b12",
-   "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
-   "link": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-   "source": "Inc42",
-   "date": "2026-12-24T16:19:02+00:00",
-   "summary": "India’s physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics.…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Physical-AI-ftr.jpg",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "a352e6fea74a",
-   "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
-   "link": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
-   "source": "Inc42",
-   "date": "2026-12-24T15:28:40+00:00",
-   "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/AI-Agents-ftr.jpg",
-   "topics": [
-    "Funding",
-    "Policy",
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "055c68fda532",
-   "title": "How Envoura is building a recycling business beyond textiles",
-   "link": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
-   "source": "YourStory",
-   "date": "2026-12-24T15:28:34+00:00",
-   "summary": "With an operational polyester textile-waste recycling facility in Gujarat that can process 25 tonnes a day, Envoura aims to build a portfolio of industrial ventures focused on material recovery. With India's first-of-its-kind operational…",
-   "image": "https://images.yourstory.com/cs/2/81f42290-b0f5-11ed-aa4d-75d0d1d6c429/1798113144090.jpeg",
-   "topics": []
-  },
-  {
-   "id": "13f19b81ab2f",
-   "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
-   "link": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
-   "source": "YourStory",
-   "date": "2026-12-24T14:54:05+00:00",
-   "summary": "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/deeptech-F-1-1664291645612.png",
-   "topics": [
-    "Funding",
-    "AI & Deep Tech"
    ]
   }
  ]
