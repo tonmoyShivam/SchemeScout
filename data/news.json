@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:14:59+00:00",
+ "generatedAt": "2026-12-30T23:34:25+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,65 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "ba159de09151",
+   "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+   "link": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+   "source": "Inc42",
+   "date": "2026-12-30T20:08:18+00:00",
+   "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-37-1.jpg",
+   "topics": []
+  },
+  {
+   "id": "d3709c08c067",
+   "title": "Starlink, Jio, OneWeb still await spectrum allocation for satellite broadband services",
+   "link": "https://yourstory.com/2026/12/starlink-jio-satellite-and-oneweb-get-licence-for-satellite-internet",
+   "source": "YourStory",
+   "date": "2026-12-30T17:55:16+00:00",
+   "summary": "Satellite internet expected to be a game changer The three companies cannot start their services as they are yet to be allocated the spectrum and comply with other regulatory requirements The government has granted satellite communication…",
+   "image": "https://images.yourstory.com/cs/2/b094ec506da611eab285b7ee8106293d/02-1618207658983.png",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "2c9c7817add3",
+   "title": "Why Zingbus skips over 300 bus services on New Year's Eve",
+   "link": "https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve",
+   "source": "YourStory",
+   "date": "2026-12-30T17:50:30+00:00",
+   "summary": "Zingbuz, an intercity mobility startup, backed by BP, forgoes nearly Rs 2 crore in potential revenue on the night of December 31.",
+   "image": "https://images.yourstory.com/cs/2/a054f1302d6c11e9aa979329348d4c3e/YearenderZingbus-1640157653275.png",
+   "topics": [
+    "Results"
+   ]
+  },
+  {
+   "id": "ac11ec9619af",
+   "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
+   "link": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/",
+   "source": "Inc42",
+   "date": "2026-12-30T15:30:05+00:00",
+   "summary": "India’s fintech sector retained its funding crown in 2026, but AI came close to taking it. Fintech startups raised $2.24…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/sector-wise-fuding-fr-100.jpg",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "d95e79460a39",
+   "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
+   "link": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+   "source": "Inc42",
+   "date": "2026-12-30T15:08:00+00:00",
+   "summary": "An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-9.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
   {
    "id": "231ff27073e5",
    "title": "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
@@ -277,7 +336,7 @@
    "source": "YourStory",
    "date": "2026-12-30T04:35:41+00:00",
    "summary": "Khosla Ventures-backed Even Healthcare has stopped renewing OPD insurance and Even Care plans, citing changes in RBI guidelines.",
-   "image": "https://images.yourstory.com/cs/2/37e5ca70873c11f1b05fb9c57f27e957/EvenHospitalRaceCourseRoadBengaluru-exterioraerial1-1798602684017.jpg",
+   "image": "https://images.yourstory.com/cs/2/37e5ca70873c11f1b05fb9c57f27e957/Untitled-30December2026at12-1798653627620.jpeg",
    "topics": [
     "Policy"
    ]
@@ -673,64 +732,6 @@
    "date": "2026-12-28T12:39:12+00:00",
    "summary": "Gurugram-based startup KleeNest, which sells home and fabric care products, has raised $2.4 Mn (about ₹26 Cr) in a seed…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ref-Image-8.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "8b0bcf5856f6",
-   "title": "2027 Startup Hiring Reset: From Headcount To Skill Count",
-   "link": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
-   "source": "Inc42",
-   "date": "2026-12-28T12:05:12+00:00",
-   "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Startup-tech-job-predictions_Ftr.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "0ac49262defc",
-   "title": "Startup news and updates: daily roundup (December 28, 2026)",
-   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-28-2026",
-   "source": "YourStory",
-   "date": "2026-12-28T12:00:47+00:00",
-   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Monday, December 28, 2026.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "cd0fcd76c924",
-   "title": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
-   "link": "https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/",
-   "source": "Inc42",
-   "date": "2026-12-28T11:56:16+00:00",
-   "summary": "WhatsApp users in Europe can exchange messages with people on participating rival apps even without downloading these apps themselves. On…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Meity-Interoperability-Proposal-ftr0.jpg",
-   "topics": []
-  },
-  {
-   "id": "4bed58c0c60c",
-   "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
-   "link": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
-   "source": "Entrackr",
-   "date": "2026-12-28T10:12:05+00:00",
-   "summary": "Gurugram-based homecare startup KleeNest has secured $2.4 million in a funding round led by Sharrp Ventures, the investment arm of the Mariwala family. Existing investor Sauce also participated in the round. The proceeds will be deployed…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/28/klenst-2026-12-28-17-44-18.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "74e7acfb88f2",
-   "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
-   "link": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
-   "source": "Inc42",
-   "date": "2026-12-28T09:38:36+00:00",
-   "summary": "Bengaluru-based defence technology startup UNMANND has raised $5 Mn (₹46.5 Cr) in a seed funding round led by Accel, with…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/UNMANND-01.jpg",
    "topics": [
     "Funding"
    ]
