@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:30:33+00:00",
+ "generatedAt": "2026-12-30T06:11:11+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,93 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "82a779c2adf8",
+   "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
+   "link": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
+   "source": "Entrackr",
+   "date": "2026-12-30T05:48:15+00:00",
+   "summary": "Indian startups raised $12.9 billion in 2026, largely unchanged from the $13 billion raised in 2025. Funding also remained below the $14.4 billion recorded in 2024, as a slowdown in the second half weighed on overall capital inflows…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/30/feature-image-2026-12-30-11-07-41.png",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "944144f4561b",
+   "title": "India’s Defence AI And The Missing Link",
+   "link": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+   "source": "Inc42",
+   "date": "2026-12-30T05:30:48+00:00",
+   "summary": "For a country’s defence forces, having access to more intelligence does not automatically translate to easier decision-making. A drone may…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Defense-ai_AI-Shift-ftr.jpg",
+   "topics": [
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "498cd024e2bb",
+   "title": "Hangyo posts Rs 329 Cr revenue in FY26, profit nosedives 87%",
+   "link": "https://entrackr.com/fintrackr/hangyo-posts-rs-329-cr-revenue-in-fy26-profit-nosedives-87-12962615",
+   "source": "Entrackr",
+   "date": "2026-12-30T04:52:41+00:00",
+   "summary": "The ice cream sector has been in the spotlight this month, with Kwality Wall's acquiring Go Zero and Hocco raising fresh capital. Another major player, Hangyo, has also reported its FY26 financial results, posting modest revenue growth…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/29/hangyo-2026-12-29-12-39-07.png",
+   "topics": [
+    "M&A",
+    "Results"
+   ]
+  },
+  {
+   "id": "867b73e66596",
+   "title": "Exclusive: Dvar AI set to raise maiden $5 Mn round led by General Catalyst",
+   "link": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
+   "source": "Entrackr",
+   "date": "2026-12-30T04:50:19+00:00",
+   "summary": "AI infrastructure startup Dvar AI is set to raise Rs 47.31 crore (approximately $5 million) in its maiden pre-seed funding round, led by General Catalyst with participation from Picus Capital. This will be the first institutional round for…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/29/dvar-2026-12-29-14-36-18.png",
+   "topics": [
+    "Funding",
+    "AI & Deep Tech"
+   ]
+  },
+  {
+   "id": "9d9dce664f89",
+   "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+   "link": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+   "source": "Inc42",
+   "date": "2026-12-30T04:48:25+00:00",
+   "summary": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FT-16.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "1d7fa62474a9",
+   "title": "Even Healthcare ends OPD plan renewals, cites RBI guidelines",
+   "link": "https://yourstory.com/2026/12/even-healthcare-ends-opd-plan-renewals",
+   "source": "YourStory",
+   "date": "2026-12-30T04:35:41+00:00",
+   "summary": "Khosla Ventures-backed Even Healthcare has stopped renewing OPD insurance and Even Care plans, citing changes in RBI guidelines.",
+   "image": "https://images.yourstory.com/cs/2/37e5ca70873c11f1b05fb9c57f27e957/EvenHospitalRaceCourseRoadBengaluru-exterioraerial1-1798602684017.jpg",
+   "topics": [
+    "Policy"
+   ]
+  },
+  {
+   "id": "0796142eadce",
+   "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+   "link": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+   "source": "Inc42",
+   "date": "2026-12-30T02:30:51+00:00",
+   "summary": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-77.png",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
   {
    "id": "ad2984a5c7b8",
    "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
@@ -188,7 +275,7 @@
    "link": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280",
    "source": "Entrackr",
    "date": "2026-12-29T10:10:47+00:00",
-   "summary": "Edtech startup Masai School is set to raise a fresh round led by new investor Saral Incorporated VCC, with participation from Capria Ventures, Omidyar Network and DSS Investments. The latest fundraise comes nearly four years after its…",
+   "summary": "Edtech startup Masai School is set to raise a fresh round led by new investor Saral Incorporated VCC, with participation from Capria Ventures, India Quotient, Omidyar Network and DSS Investments. The latest fundraise comes nearly four…",
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/10/22/masai-2026-10-22-12-57-05.png",
    "topics": [
     "Funding"
@@ -641,87 +728,6 @@
    "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Weekly-funding-1741961216560.jpg",
    "topics": [
     "Funding"
-   ]
-  },
-  {
-   "id": "98b94edc4f0d",
-   "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
-   "link": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
-   "source": "Inc42",
-   "date": "2026-12-27T09:30:30+00:00",
-   "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/video-data-analytics-ftr-updated.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "b8e39b4e9506",
-   "title": "Ola’s Financial Troubles Are Coming Full Circle",
-   "link": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-   "source": "Inc42",
-   "date": "2026-12-27T01:30:35+00:00",
-   "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Ola-Crisis-Outline-ftr.jpg",
-   "topics": []
-  },
-  {
-   "id": "25f0e9f3e1cd",
-   "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
-   "link": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
-   "source": "Inc42",
-   "date": "2026-12-27T00:47:07+00:00",
-   "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-36-1.jpg",
-   "topics": []
-  },
-  {
-   "id": "781ae047c347",
-   "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
-   "link": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
-   "source": "Inc42",
-   "date": "2026-12-26T17:48:00+00:00",
-   "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Enterprise-AI-Growth-Ftr.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "4e96e303cda5",
-   "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-   "link": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
-   "source": "Inc42",
-   "date": "2026-12-26T17:35:19+00:00",
-   "summary": "Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Tech-Stocks_Dec-26-ftr0.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "9cb50ceb8fd7",
-   "title": "Startup Profitability: Who Turned The Corner In 2026?",
-   "link": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
-   "source": "Inc42",
-   "date": "2026-12-26T15:42:44+00:00",
-   "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/biggest-profitability-turnarounds-of-2026_Ftr.jpg",
-   "topics": [
-    "Funding",
-    "Results"
-   ]
-  },
-  {
-   "id": "ce6d7cd3be6b",
-   "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-   "link": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-   "source": "Inc42",
-   "date": "2026-12-26T12:11:59+00:00",
-   "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Listed-Tracker_Ftr_Social_Dec26_Ftr.jpg",
-   "topics": [
-    "Results"
    ]
   }
  ]
