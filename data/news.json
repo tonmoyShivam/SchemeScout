@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:11:11+00:00",
+ "generatedAt": "2026-12-30T07:04:04+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,45 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "a024b1200c0e",
+   "title": "MoveInSync files DRHP for Rs 320 Cr IPO; Nexus, Inventus, BVP and others to sell shares",
+   "link": "https://entrackr.com/news/moveinsync-files-drhp-for-rs-320-cr-ipo-nexus-inventus-bvp-and-others-to-sell-shares-12963029",
+   "source": "Entrackr",
+   "date": "2026-12-30T06:41:48+00:00",
+   "summary": "Bengaluru-based workplace commute management platform MoveInSync Technology Solutions has filed its draft red herring prospectus (DRHP) with market regulator SEBI for an initial public offering (IPO). The proposed IPO comprises a fresh…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/30/moveinsync-ipo-2026-12-30-12-04-56.png",
+   "topics": [
+    "IPO & Markets",
+    "Policy"
+   ]
+  },
+  {
+   "id": "577b96484940",
+   "title": "Honasa to acquire additional 26% stake in Fang Oral parent, take majority control",
+   "link": "https://entrackr.com/snippets/honasa-to-acquire-additional-26-stake-in-fang-oral-parent-take-majority-control-12962929",
+   "source": "Entrackr",
+   "date": "2026-12-30T06:33:51+00:00",
+   "summary": "Honasa Consumer, the parent company of Mamaearth, has approved the acquisition of an additional 26% stake in Couch Commerce, the company behind oral care brand Fang Oral, for Rs 85 crore. The company's board approved the acquisition on…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/30/honasa-2026-12-30-11-58-41.png",
+   "topics": [
+    "M&A"
+   ]
+  },
+  {
+   "id": "8f60cc8265f0",
+   "title": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
+   "link": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
+   "source": "Inc42",
+   "date": "2026-12-30T06:22:24+00:00",
+   "summary": "Battery swapping company Battery Smart has built a business around letting commercial EV drivers use batteries without buying them. Its…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Battery-Smart-Shareholding-Pattern-ftr.jpg",
+   "topics": [
+    "Funding",
+    "IPO & Markets",
+    "Results"
+   ]
+  },
   {
    "id": "82a779c2adf8",
    "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
@@ -692,42 +731,6 @@
    "image": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/Yourparagraphtext3-1772797391390.png",
    "topics": [
     "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "d33bea50fcf2",
-   "title": "Indian Startup IPO Tracker 2026",
-   "link": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-   "source": "Inc42",
-   "date": "2026-12-27T15:41:54+00:00",
-   "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/01/FTR-2-100.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "9e2e31d5dae8",
-   "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
-   "link": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
-   "source": "Inc42",
-   "date": "2026-12-27T12:30:35+00:00",
-   "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/IPO-Outlook-2027-ftr0.jpg",
-   "topics": [
-    "IPO & Markets"
-   ]
-  },
-  {
-   "id": "b17efb562508",
-   "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
-   "link": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
-   "source": "YourStory",
-   "date": "2026-12-27T10:23:16+00:00",
-   "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Weekly-funding-1741961216560.jpg",
-   "topics": [
-    "Funding"
    ]
   }
  ]

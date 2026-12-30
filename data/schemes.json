@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:53:06+00:00",
+ "generatedAt": "2026-12-30T07:04:03+00:00",
  "baselineDate": "2026-12-18",
  "count": 457,
  "sources": [
@@ -22633,38 +22633,6 @@
    "summary": "“Financial Assistance To Cottage Industries'' under the “Investment Promotion Scheme (IPS)”, implemented by the Dept. of Industries, U.T. Administration Of DNH & DD, aims to provide financial assistance to Cottage Industries on the term loan taken through banks.",
    "source": "myScheme",
    "sourceUrl": "https://www.myscheme.gov.in/schemes/ipsfaci",
-   "details": "The scheme “Financial Assistance To Cottage Industries” is a sub scheme under the “Investment Promotion Scheme (IPS)” for Cottage Industries. It was launched on 3rd July, 2015 for a period of five years by the Dept. of Industries, U.T. Administration Of Dadra & Nagar Haveli And Daman & Diu. Now it has been extended further from 20th May, 2022 and shall be operative till 19th May, 2027.\n> **Objective of the \"Investment Promotion Scheme (IPS)”:**\n\nThe scheme envisages to provide incentives and assistance to the MSME Sector in order to nurture them and protect them from market vagaries thereby making them vibrant and successful.  therefore making the U.T. a Special Hub for the MSME sector; maximize Women participation in the business sector, reduce unemployment among the local residents and incentivize the industries to employ resident laborers etc.\n> **Objective of the \"Financial Assistance To Cottage Industries\" Sub-scheme:**\n\nUnder this scheme, financial assistance shall be provided to Cottage Industries on the term loan taken through Nationalized Banks, Cooperative banks, Public sector Banks or Private Banks.",
-   "benefits": "- **Rate of Capital Subsidy:** 25% of the term loan amount for setting up of the Cottage Industry up to a maximum of ₹5,00,000/-.\n\n  - **Rate of Interest Subsidy:** 50% of the Interest charged by Bank or NBFC or Cooperative Bank shall be reimbursed up to a period of 5 years from the date of commencement of Production.\n**Note:**\n\n  - 10% additional capital subsidy shall be provided to Scheduled Castes/ Scheduled Tribes / Women/ Differently abled having 30% or more disability.\n  - Maximum limit of the Bank Loan should be ₹20,00,000/-.",
-   "exclusions": "",
-   "benefitTypes": "Cash",
-   "refs": [
-    {
-     "title": "Guidelines",
-     "url": "https://swp.dddgov.in/assets/pdf/Notification_IPS_2022_DNH_DD.pdf"
-    },
-    {
-     "title": "FAQs",
-     "url": "https://swp.dddgov.in/assets/pdf/FAQs_IPS_2022.pdf"
-    }
-   ],
-   "eligibility": "- The applicant should be associated with Cottage Industry.\n  - The applicant should be above 18 years of age.\n  - The applicant should have passed minimum standard Four (IV).\n  - The applicant should have undergone training for minimum one month from Government of India recognized Institutes, in the area of the proposed business.\n\nOr,\nThe applicant should have experience of minimum 1 year in the same activity\nOr\nThe applicant should be hereditary craftsperson.",
-   "apply": [
-    {
-     "mode": "Online",
-     "steps": "> **Registration Process****:**\n\nStep 1: Visit the [Registration ](https://swp.dddgov.in/registration)page of the Official Website.\nStep 2: Provide the information in the respective input spaces and click on “Register”.\nStep 3: Verify your email address using the verification link sent on your email (If Mail is Not Received Your Inbox. Please Check the Spam).\nStep 4: Click the Link/URL in the received email or Paste Link/URL in browser's address bar to complete your Account Verification.\nStep 5: Now enter “111111” as OTP to verify your mobile number. Mobile Number and Pin Successfully will be sent to the registered Email Address.\nStep 6: On successful registration the login credentials will be received in the registered email.\n> **Application Process**:\n\nStep 1: Visit the user [Login ](https://swp.dddgov.in/login)page of the Official Website.\nStep 2: Enter registered Mobile Number along with PIN sent on your email then click “Log In”.\nStep 3: On successful Log In, from the left side menu bar click on “Departments & Services” tab.\nStep 4: Scroll down to “District Industries Centre DD & DNH” and click on the “Click Here” button to apply for “Investment Promotion Scheme : 2022 to 2027 (20 May 2022 to 19 May 2027)”. \nStep 5: “Common Application Form” will be open. Enter all the details in required input fields and upload all the mandatory documents.\nStep 6: After successful entry of the information, verify all the details and click on the “Submit” button to complete the application process.\n> **Helpdesk****:**\n\nDistrict Industries Centre,\n**Contact No.:** 0260-2260871 / 0260-2260310\n**E-mail Address:** dic-dd@nic.in\nFor Technical Assistance on Single Window Portal (i.e. https://investdd.in)  Contact No. : 0260-2231885 / 2231886  E-Mail : ddegs-dd@nic.in"
-    }
-   ],
-   "documents": "1. Corporate Identification Number (CIN) Document.\n   1. Taxpayer Identification Number (TIN) Document.\n   1. Permanent Account Number (PAN) Document.*\n   1. Goods and Services Tax Number (GST) Document.\n   1. Other Registrations Document.\n   1. Copy of Udyam Registration /Industrial Entrepreneur Memorandum, as applicable.\n   1. Copy of Partnership Deed and Firm Registration Certificate in case of partnership concern or Memorandum & Articles of Association and Date of Incorporation Certificate in case of Public/Private Limited companies.\n   1. Copy of land purchase deed duly signed by the applicant (If the Enterprise is functioning in its own land).\n   1. Copy of registered lease agreement for a minimum period of 5 years from the date of commencement of commercial production (If the Enterprise is functioning in a leased land/ building).\n   1. Copy of sanction order from Electricity Department for power supply with copy of the latest bill.\n   1. Authorization letter.\n   1. Copy of Consent to Operate / Renewal from PCC, DNH & DD (as applicable for [Notification No. PCC/DMN/13(PART VI)/2020-21/448 DATED 25/01/2021](https://www.daman.nic.in/websites/Pollution-Control-Committee/2021/448-25-01-2021.pdf)).   1. Copy of Factory licensee.\n   1. [Undertaking](https://swp.dddgov.in/assets/department/dic/inc/UNDERTAKING.pdf).   1. Any other document as required.",
-   "schemeType": "",
-   "subCategory": [
-    "Setting up / start-up / entrepreneurship"
-   ],
-   "targetBeneficiaries": [
-    "Individual",
-    "Business Entity",
-    "Industries"
-   ],
-   "openDate": "2015-07-03",
    "topics": [
     "Funding & Grants",
     "Loans & Credit",
@@ -22675,7 +22643,35 @@
     "Online"
    ],
    "applyUrl": "https://swp.dddgov.in/registration",
-   "firstSeen": "2026-12-18"
+   "firstSeen": "2026-12-18",
+   "details": "The scheme “Financial Assistance To Cottage Industries” is a sub scheme under the “Investment Promotion Scheme (IPS)” for Cottage Industries. It was launched on 3rd July, 2015 for a period of five years by the Dept. of Industries, U.T. Administration Of Dadra & Nagar Haveli And Daman & Diu. Now it has been extended further from 20th May, 2022 and shall be operative till 19th May, 2027.\n> **Objective of the \"Investment Promotion Scheme (IPS)”:**\n\nThe scheme envisages to provide incentives and assistance to the MSME Sector in order to nurture them and protect them from market vagaries thereby making them vibrant and successful.  therefore making the U.T. a Special Hub for the MSME sector; maximize Women participation in the business sector, reduce unemployment among the local residents and incentivize the industries to employ resident laborers etc.\n> **Objective of the \"Financial Assistance To Cottage Industries\" Sub-scheme:**\n\nUnder this scheme, financial assistance shall be provided to Cottage Industries on the term loan taken through Nationalized Banks, Cooperative banks, Public sector Banks or Private Banks.",
+   "benefits": "- **Rate of Capital Subsidy:** 25% of the term loan amount for setting up of the Cottage Industry up to a maximum of ₹5,00,000/-.\n\n  - **Rate of Interest Subsidy:** 50% of the Interest charged by Bank or NBFC or Cooperative Bank shall be reimbursed up to a period of 5 years from the date of commencement of Production.\n**Note:**\n\n  - 10% additional capital subsidy shall be provided to Scheduled Castes/ Scheduled Tribes / Women/ Differently abled having 30% or more disability.\n  - Maximum limit of the Bank Loan should be ₹20,00,000/-.",
+   "exclusions": "",
+   "eligibility": "- The applicant should be associated with Cottage Industry.\n  - The applicant should be above 18 years of age.\n  - The applicant should have passed minimum standard Four (IV).\n  - The applicant should have undergone training for minimum one month from Government of India recognized Institutes, in the area of the proposed business.\n\nOr,\nThe applicant should have experience of minimum 1 year in the same activity\nOr\nThe applicant should be hereditary craftsperson.",
+   "apply": [
+    {
+     "mode": "Online",
+     "steps": "> **Registration Process****:**\n\nStep 1: Visit the [Registration ](https://swp.dddgov.in/registration)page of the Official Website.\nStep 2: Provide the information in the respective input spaces and click on “Register”.\nStep 3: Verify your email address using the verification link sent on your email (If Mail is Not Received Your Inbox. Please Check the Spam).\nStep 4: Click the Link/URL in the received email or Paste Link/URL in browser's address bar to complete your Account Verification.\nStep 5: Now enter “111111” as OTP to verify your mobile number. Mobile Number and Pin Successfully will be sent to the registered Email Address.\nStep 6: On successful registration the login credentials will be received in the registered email.\n> **Application Process**:\n\nStep 1: Visit the user [Login ](https://swp.dddgov.in/login)page of the Official Website.\nStep 2: Enter registered Mobile Number along with PIN sent on your email then click “Log In”.\nStep 3: On successful Log In, from the left side menu bar click on “Departments & Services” tab.\nStep 4: Scroll down to “District Industries Centre DD & DNH” and click on the “Click Here” button to apply for “Investment Promotion Scheme : 2022 to 2027 (20 May 2022 to 19 May 2027)”. \nStep 5: “Common Application Form” will be open. Enter all the details in required input fields and upload all the mandatory documents.\nStep 6: After successful entry of the information, verify all the details and click on the “Submit” button to complete the application process.\n> **Helpdesk****:**\n\nDistrict Industries Centre,\n**Contact No.:** 0260-2260871 / 0260-2260310\n**E-mail Address:** dic-dd@nic.in\nFor Technical Assistance on Single Window Portal (i.e. https://investdd.in)  Contact No. : 0260-2231885 / 2231886  E-Mail : ddegs-dd@nic.in"
+    }
+   ],
+   "documents": "1. Corporate Identification Number (CIN) Document.\n   1. Taxpayer Identification Number (TIN) Document.\n   1. Permanent Account Number (PAN) Document.*\n   1. Goods and Services Tax Number (GST) Document.\n   1. Other Registrations Document.\n   1. Copy of Udyam Registration /Industrial Entrepreneur Memorandum, as applicable.\n   1. Copy of Partnership Deed and Firm Registration Certificate in case of partnership concern or Memorandum & Articles of Association and Date of Incorporation Certificate in case of Public/Private Limited companies.\n   1. Copy of land purchase deed duly signed by the applicant (If the Enterprise is functioning in its own land).\n   1. Copy of registered lease agreement for a minimum period of 5 years from the date of commencement of commercial production (If the Enterprise is functioning in a leased land/ building).\n   1. Copy of sanction order from Electricity Department for power supply with copy of the latest bill.\n   1. Authorization letter.\n   1. Copy of Consent to Operate / Renewal from PCC, DNH & DD (as applicable for [Notification No. PCC/DMN/13(PART VI)/2020-21/448 DATED 25/01/2021](https://www.daman.nic.in/websites/Pollution-Control-Committee/2021/448-25-01-2021.pdf)).   1. Copy of Factory licensee.\n   1. [Undertaking](https://swp.dddgov.in/assets/department/dic/inc/UNDERTAKING.pdf).   1. Any other document as required.",
+   "refs": [
+    {
+     "title": "Guidelines",
+     "url": "https://swp.dddgov.in/assets/pdf/Notification_IPS_2022_DNH_DD.pdf"
+    },
+    {
+     "title": "FAQs",
+     "url": "https://swp.dddgov.in/assets/pdf/FAQs_IPS_2022.pdf"
+    }
+   ],
+   "benefitTypes": "Cash",
+   "schemeType": "",
+   "targetBeneficiaries": [
+    "Individual",
+    "Business Entity",
+    "Industries"
+   ]
   },
   {
    "id": "ipshacihh",
