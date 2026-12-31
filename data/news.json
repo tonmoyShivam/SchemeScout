@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:10:02+00:00",
+ "generatedAt": "2026-12-31T07:12:30+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -17,6 +17,16 @@
  "count": 60,
  "stories": [
   {
+   "id": "ba159de09151",
+   "title": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions",
+   "link": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+   "source": "Inc42",
+   "date": "2026-12-31T06:40:18+00:00",
+   "summary": "Update | December 31, 2026, 12:00 IST CoinSwitch has sought clarity on the applicability of FEMA to virtual digital asset…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-37-1.jpg",
+   "topics": []
+  },
+  {
    "id": "0b3254715a54",
    "title": "The Souled Store crosses Rs 700 Cr revenue in FY26; profit jumps 2.6X",
    "link": "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049",
@@ -26,6 +36,18 @@
    "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/30/the-souled-store-2026-12-30-12-55-31.png",
    "topics": [
     "Results"
+   ]
+  },
+  {
+   "id": "dba6acf3dbe3",
+   "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+   "link": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+   "source": "Inc42",
+   "date": "2026-12-31T06:00:53+00:00",
+   "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/fintech-AFR-FUNDING_YIR-FTR-100.jpg",
+   "topics": [
+    "Funding"
    ]
   },
   {
@@ -76,14 +98,16 @@
    ]
   },
   {
-   "id": "ba159de09151",
-   "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
-   "link": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+   "id": "6385cb0e047c",
+   "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+   "link": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
    "source": "Inc42",
-   "date": "2026-12-30T20:08:18+00:00",
-   "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-37-1.jpg",
-   "topics": []
+   "date": "2026-12-30T23:30:22+00:00",
+   "summary": "Hyderabad pulled ahead of India’s other emerging startup hubs in 2026, recording growth in both funding and deal activity. Meanwhile,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Top-Emerging-startup-hubs_YIR-FTR0.jpg",
+   "topics": [
+    "Funding"
+   ]
   },
   {
    "id": "d3709c08c067",
@@ -708,30 +732,6 @@
    "summary": "Naukri parent Info Edge disclosed cybersecurity incidents at its matrimonial platform Jeevansathi and HR tech subsidiary Zwayam Digital, adding to…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Cyberattack-ft.png",
    "topics": []
-  },
-  {
-   "id": "240b8d0790ca",
-   "title": "Perfios Aims Big AI Win With Small Models",
-   "link": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
-   "source": "Inc42",
-   "date": "2026-12-29T05:30:30+00:00",
-   "summary": "Indian banking is fast gearing up for an AI-driven future. They are increasingly deploying AI to assess creditworthiness, process loan…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Perfios-AI-Strategy-Feature.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
-  },
-  {
-   "id": "4269ed84af5c",
-   "title": "Ecommerce’s New Middleman Problem",
-   "link": "https://inc42.com/features/ecommerces-new-middleman-problem/",
-   "source": "Inc42",
-   "date": "2026-12-29T05:30:29+00:00",
-   "summary": "An online shopper who wants a kurta under ₹2,000 can now ask an AI assistant to shortlist options suitable for…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-2-2.jpg",
-   "topics": [
-    "AI & Deep Tech"
-   ]
   }
  ]
 }
