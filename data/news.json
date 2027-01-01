@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:30:41+00:00",
+ "generatedAt": "2027-01-01T19:47:21+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,67 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "a654be18792a",
+   "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+   "link": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+   "source": "Inc42",
+   "date": "2027-01-01T15:36:39+00:00",
+   "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/FTR-41.jpg",
+   "topics": [
+    "Funding",
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "b2e26c2c41c6",
+   "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+   "link": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+   "source": "Inc42",
+   "date": "2027-01-01T15:28:42+00:00",
+   "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/ftr-40.jpg",
+   "topics": []
+  },
+  {
+   "id": "59ada633e91b",
+   "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+   "link": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+   "source": "YourStory",
+   "date": "2027-01-01T09:45:21+00:00",
+   "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
+   "image": "https://images.yourstory.com/cs/2/a09f22505c6411ea9c48a10bad99c62f/Imageq8ub-1733834495908.jpg",
+   "topics": [
+    "Funding",
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "d8114b660a27",
+   "title": "Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+   "link": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298",
+   "source": "Entrackr",
+   "date": "2027-01-01T08:39:05+00:00",
+   "summary": "Quick commerce company Zepto has raised Rs 444.36 crore through the first tranche of its pre-IPO placement, allotting compulsorily convertible preference shares (CCPS) to 10 investors, including existing backers Glade Brook Capital…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/06/12/zepto-2026-06-12-12-36-05.png",
+   "topics": [
+    "Funding",
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "e582cfdc52c1",
+   "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+   "link": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+   "source": "Inc42",
+   "date": "2027-01-01T07:30:04+00:00",
+   "summary": "It was a turbulent 2026 for Indian SaaS startups. According to Inc42’s Annual Indian Tech & Startup Trends Report, 2026,…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/yir26-saas-funding-fall-FTTR-100.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
   {
    "id": "cef147a17c60",
    "title": "Ola Electric slips to eighth spot as EV two-wheeler sales fall 18% in December",
@@ -662,68 +723,6 @@
    "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/allianz-inc42-feature-1360x1020-1.jpg",
    "topics": []
-  },
-  {
-   "id": "233af7241837",
-   "title": "Telangana Extends EV Road Tax Exemption By A Year",
-   "link": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/",
-   "source": "Inc42",
-   "date": "2026-12-29T15:45:18+00:00",
-   "summary": "To spur the adoption of electric vehicles (EVs) in the state, the Telangana government has extended its full waiver on…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/EV-sales-January.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "0caf5659bc08",
-   "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
-   "link": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
-   "source": "Inc42",
-   "date": "2026-12-29T14:48:35+00:00",
-   "summary": "On an acquisition spree, edtech major PhysicsWallah’s (PW) board has now approved the acquisition of up to 65.85% stake in…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/PhysicsWallah-IPO-ftr-2-1.jpg",
-   "topics": [
-    "M&A"
-   ]
-  },
-  {
-   "id": "5a9a82dd3d62",
-   "title": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
-   "link": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296",
-   "source": "Entrackr",
-   "date": "2026-12-29T14:27:01+00:00",
-   "summary": "Edtech unicorn PhysicsWallah (PW) has approved the acquisition of up to 65.85% stake in SmartSchool Education Limited in six tranches, according to a regulatory filing. The company's board approved the deal on December 1, 2026. In the…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/29/physicswallah-smartschool-2026-12-29-19-56-38.png",
-   "topics": [
-    "M&A",
-    "Policy"
-   ]
-  },
-  {
-   "id": "8e2a16fc244d",
-   "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
-   "link": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
-   "source": "Inc42",
-   "date": "2026-12-29T14:24:27+00:00",
-   "summary": "Maharashtra government has given bike taxi aggregators Ola, Uber and Rapido until January 31, 2027, to obtain the necessary licences…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/E-bike-taxi.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "56c1657bd612",
-   "title": "FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr",
-   "link": "https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr/",
-   "source": "Inc42",
-   "date": "2026-12-29T13:22:59+00:00",
-   "summary": "IPO-bound logistics company FarEye reported a consolidated net profit of ₹2.8 Cr in June 2026 quarter (Q1 FY27) against a…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/fareye-FY22-featured-.png",
-   "topics": [
-    "IPO & Markets",
-    "Results"
-   ]
   }
  ]
 }
