@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:44:33+00:00",
+ "generatedAt": "2027-01-01T07:30:41+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,16 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "cef147a17c60",
+   "title": "Ola Electric slips to eighth spot as EV two-wheeler sales fall 18% in December",
+   "link": "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+   "source": "Entrackr",
+   "date": "2027-01-01T07:03:32+00:00",
+   "summary": "India's electric two-wheeler market declined 18% month-on-month in December 2026, with total sales falling to 1.85 lakh units from 2.25 lakh units in November. Most major players reported a significant drop in sales during the month…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/12/01/ev-2026-12-01-10-02-31.png",
+   "topics": []
+  },
   {
    "id": "db88af192304",
    "title": "UPI hits record 25.85 Bn transactions in December, monthly volume rises 4.5%",
@@ -713,18 +723,6 @@
    "topics": [
     "IPO & Markets",
     "Results"
-   ]
-  },
-  {
-   "id": "1a1cb56e6397",
-   "title": "Self-driving startup Minus Zero to shut down",
-   "link": "https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down",
-   "source": "YourStory",
-   "date": "2026-12-29T12:04:35+00:00",
-   "summary": "The Bengaluru-based startup, which raised $3 million and counted Ashok Leyland among its partners, struggled to commercialise its autonomous driving technology.",
-   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture1-1798547104440.png",
-   "topics": [
-    "Funding"
    ]
   }
  ]
