@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:30:27+00:00",
+ "generatedAt": "2027-01-01T06:44:33+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,50 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "db88af192304",
+   "title": "UPI hits record 25.85 Bn transactions in December, monthly volume rises 4.5%",
+   "link": "https://entrackr.com/news/upi-hits-record-2585-bn-transactions-in-december-monthly-volume-rises-45-12974698",
+   "source": "Entrackr",
+   "date": "2027-01-01T05:59:13+00:00",
+   "summary": "Unified Payments Interface (UPI) recorded its highest-ever monthly transaction volume in December 2026, processing 25.85 billion transactions worth Rs 32.37 lakh crore, according to data released by the National Payments Corporation of…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2024/12/31/uZFueQZkFImoYEzeDEJJ.jpg",
+   "topics": []
+  },
+  {
+   "id": "90747d34c429",
+   "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+   "link": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+   "source": "Inc42",
+   "date": "2027-01-01T04:31:56+00:00",
+   "summary": "India’s startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-FTR-100-2.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "e627eb12077b",
+   "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+   "link": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+   "source": "Inc42",
+   "date": "2027-01-01T03:30:58+00:00",
+   "summary": "Earlier this week, employee commute solutions provider MoveInSync Technology Solutions filed its draft red herring prospectus (DRHP) with SEBI for…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-39.jpg",
+   "topics": [
+    "IPO & Markets"
+   ]
+  },
+  {
+   "id": "5767c1f517f7",
+   "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+   "link": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+   "source": "Inc42",
+   "date": "2027-01-01T01:30:00+00:00",
+   "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/The-2027-Forecast-outlook-2027_-ftr0.jpg",
+   "topics": []
+  },
   {
    "id": "12f19ea5d118",
    "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
@@ -679,54 +723,6 @@
    "date": "2026-12-29T12:04:35+00:00",
    "summary": "The Bengaluru-based startup, which raised $3 million and counted Ashok Leyland among its partners, struggled to commercialise its autonomous driving technology.",
    "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/Picture1-1798547104440.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "2a56034a9379",
-   "title": "Chiratae-Backed Minus Zero Winds Down After Five Years",
-   "link": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
-   "source": "Inc42",
-   "date": "2026-12-29T11:52:22+00:00",
-   "summary": "Bengaluru-based autonomous driving startup Minus Zero is winding down operations after five years, with cofounder and CEO Gagandeep Reehal saying…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Minus-Zero-ftr.png",
-   "topics": [
-    "People"
-   ]
-  },
-  {
-   "id": "a4f6c327941e",
-   "title": "Centre Says No Plans To Introduce Regulatory Framework For Cryptocurrency",
-   "link": "https://inc42.com/buzz/centre-says-no-plans-to-introduce-regulatory-framework-for-cryptocurrency/",
-   "source": "Inc42",
-   "date": "2026-12-29T11:36:21+00:00",
-   "summary": "The Centre does not plan to introduce a “comprehensive regulatory framework” for cryptocurrency exchanges and digital asset service providers in…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/Crypto-story-1.jpg",
-   "topics": [
-    "Policy"
-   ]
-  },
-  {
-   "id": "53ed5412d5a8",
-   "title": "Startup news and updates: Daily roundup (December 29, 2026)",
-   "link": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026",
-   "source": "YourStory",
-   "date": "2026-12-29T10:50:43+00:00",
-   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Tuesday, December 29, 2026.",
-   "image": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "28d807771c6f",
-   "title": "Exclusive: Masai School valuation surges 2.5X to Rs 1,050 Cr in new round",
-   "link": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280",
-   "source": "Entrackr",
-   "date": "2026-12-29T10:10:47+00:00",
-   "summary": "Edtech startup Masai School is set to raise a fresh round led by new investor Saral Incorporated VCC, with participation from Capria Ventures, India Quotient, Omidyar Network and DSS Investments. The latest fundraise comes nearly four…",
-   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2026/10/22/masai-2026-10-22-12-57-05.png",
    "topics": [
     "Funding"
    ]
