@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:59:33+00:00",
+ "generatedAt": "2027-01-02T13:35:02+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,32 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "1eabee962b22",
+   "title": "Funding and acquisitions in Indian startups this week [Dec 28- Jan 02]",
+   "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-28-jan-02-12979264",
+   "source": "Entrackr",
+   "date": "2027-01-02T08:22:40+00:00",
+   "summary": "This week, 8 Indian startups raised a total of $74.58 million across 4 growth-stage and 4 early-stage funding rounds. The ecosystem also witnessed 2 mergers and acquisitions and one shutdown. In comparison, 19 startups raised $197.6…",
+   "image": "https://img-cdn.publive.online/fit-in/1280x960/entrackr/media/media_files/2027/01/02/image-2-jan-2027-01-02-13-46-33.png",
+   "topics": [
+    "Funding",
+    "M&A"
+   ]
+  },
+  {
+   "id": "39f905e4611f",
+   "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+   "link": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+   "source": "YourStory",
+   "date": "2027-01-02T06:57:30+00:00",
+   "summary": "Amid rising cyber threats, the Reserve Bank on Friday announced that it is hiring chiefs for artificial intelligence and information security. The central bank is also hiring a chief technology officer (CTO) and a chief fintech officer, as…",
+   "image": "https://images.yourstory.com/cs/2/f49f80307d7911eaa66f3b309d9a28f5/Imagec0md-1632036527125.jpg",
+   "topics": [
+    "Policy",
+    "AI & Deep Tech"
+   ]
+  },
   {
    "id": "b2b1c1086ee3",
    "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
@@ -703,28 +729,6 @@
    "topics": [
     "AI & Deep Tech"
    ]
-  },
-  {
-   "id": "2e31d8c0d496",
-   "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
-   "link": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
-   "source": "YourStory",
-   "date": "2026-12-29T17:13:31+00:00",
-   "summary": "The acquisition of SmartSchool gives PhysicsWallah a strong foothold in the K-12 school education segment.",
-   "image": "https://images.yourstory.com/cs/2/220356402d6d11e9aa979329348d4c3e/Pandeyji-1798563186828.png",
-   "topics": [
-    "M&A"
-   ]
-  },
-  {
-   "id": "c6b483d319ec",
-   "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
-   "link": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
-   "source": "Inc42",
-   "date": "2026-12-29T16:26:05+00:00",
-   "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/cyber-fraud-feature-1360x1020-1.jpg",
-   "topics": []
   }
  ]
 }
