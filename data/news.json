@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:47:21+00:00",
+ "generatedAt": "2027-01-02T05:59:39+00:00",
  "sources": [
   {
    "name": "Inc42",
@@ -16,6 +16,30 @@
  ],
  "count": 60,
  "stories": [
+  {
+   "id": "b2b1c1086ee3",
+   "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+   "link": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+   "source": "Inc42",
+   "date": "2027-01-02T05:00:59+00:00",
+   "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2027/01/AFR-FUNDING_YIR-FTR-100.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
+  {
+   "id": "ab255afcdc19",
+   "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+   "link": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+   "source": "Inc42",
+   "date": "2027-01-02T03:30:52+00:00",
+   "summary": "With the onset of the New Year and festive celebrations, the funding flow remained subdued in the Indian startup ecosystem.…",
+   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-31-Ftr-100.jpg",
+   "topics": [
+    "Funding"
+   ]
+  },
   {
    "id": "a654be18792a",
    "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
@@ -700,28 +724,6 @@
    "date": "2026-12-29T16:26:05+00:00",
    "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers…",
    "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/cyber-fraud-feature-1360x1020-1.jpg",
-   "topics": []
-  },
-  {
-   "id": "5050e560a86d",
-   "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
-   "link": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
-   "source": "Inc42",
-   "date": "2026-12-29T16:20:05+00:00",
-   "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/bitcoin-featured-1.png",
-   "topics": [
-    "Funding"
-   ]
-  },
-  {
-   "id": "352d5b43afbb",
-   "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
-   "link": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
-   "source": "Inc42",
-   "date": "2026-12-29T16:14:43+00:00",
-   "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from…",
-   "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/allianz-inc42-feature-1360x1020-1.jpg",
    "topics": []
   }
  ]
